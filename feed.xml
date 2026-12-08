@@ -2,156 +2,156 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Mexican News</title>
   <id>tag:atorizva.github.io,2026:rss-mexican-news</id>
-  <updated>2026-12-07T18:09:14Z</updated>
+  <updated>2026-12-08T17:32:04Z</updated>
   <link href="https://atorizva.github.io/rss-mexican-news/feed.xml" rel="self" />
   <entry>
-    <title>EU suspende inspecciones de aguacate en Michoacán por seguridad</title>
-    <link href="https://www.excelsior.com.mx/internacional/eu-suspende-inspecciones-aguacate-michoacan-por-seguridad" />
-    <id>https://www.excelsior.com.mx/internacional/eu-suspende-inspecciones-aguacate-michoacan-por-seguridad</id>
-    <updated>2026-12-07T17:50:15Z</updated>
-    <summary>Estados Unidos pidió retirar temporalmente a inspectores de APHIS de empacadoras en Michoacán.</summary>
+    <title>Peso va por su cuarta jornada de pérdidas; precio del dólar hoy 8 de diciembre de 2026</title>
+    <link href="https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-8-diciembre-2026" />
+    <id>https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-8-diciembre-2026</id>
+    <updated>2026-12-08T17:20:29Z</updated>
+    <summary>El peso mexicano retrocede 0.57% este martes y cotiza en 19.9337 por dólar, perfilando cuatro sesiones a la baja antes de la decisión de tasas de la Fed.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Aumento del salario mínimo debe acompañarse de baja de impuestos, dice CCE; pide aumento en la productividad</title>
-    <link href="https://www.eluniversal.com.mx/cartera/aumento-del-salario-minimo-debe-acompanarse-de-baja-de-impuestos-dice-cce-pide-aumento-en-la-productividad/" />
-    <id>https://www.eluniversal.com.mx/cartera/aumento-del-salario-minimo-debe-acompanarse-de-baja-de-impuestos-dice-cce-pide-aumento-en-la-productividad/</id>
-    <updated>2026-12-07T17:49:05Z</updated>
-    <summary>A partir del 1 de enero de 2027, el salario mínimo general subirá a 348.12 pesos diarios, mientras que en la Zona Libre de la Frontera Norte aumentará a 462.91 pesos diarios</summary>
+    <title>Listo el árbitro para la final: el dato con Chivas que llama la atención</title>
+    <link href="https://www.excelsior.com.mx/deportes/listo-arbitro-para-final-dato-con-chivas-que-llama-atencion" />
+    <id>https://www.excelsior.com.mx/deportes/listo-arbitro-para-final-dato-con-chivas-que-llama-atencion</id>
+    <updated>2026-12-08T17:02:10Z</updated>
+    <summary>La Comisión de Árbitros reveló que Víctor Alfonso Cáceres será el árbitro central para la ida de la final del Apertura 2026 de la Liga MX. No ha perdido el Rebaño con él</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Muere a los 69 años Frank Miller, leyenda del cómic y creador de Sin City</title>
+    <link href="https://www.excelsior.com.mx/espectaculos/muere-69-anos-frank-miller-leyenda-comic-y-creador-sin-city" />
+    <id>https://www.excelsior.com.mx/espectaculos/muere-69-anos-frank-miller-leyenda-comic-y-creador-sin-city</id>
+    <updated>2026-12-08T16:59:02Z</updated>
+    <summary>Frank Miller, leyenda del cómic y creador de Sin City, 300 y Batman The Dark Knight, murió a los 69 años en Nueva York.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Sheinbaum rechaza que fallo de la Corte obligue a maquiladoras exportadoras a pagar IVA</title>
+    <link href="https://www.excelsior.com.mx/nacional/sheinbaum-rechaza-que-fallo-corte-obligue-maquiladoras-exportadoras-pagar-iva" />
+    <id>https://www.excelsior.com.mx/nacional/sheinbaum-rechaza-que-fallo-corte-obligue-maquiladoras-exportadoras-pagar-iva</id>
+    <updated>2026-12-08T16:42:10Z</updated>
+    <summary>La mandataria señaló que aquellas que reciben insumos de Estados Unidos, los transforman en México y exportan el producto terminado no están obligadas.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Se mantiene contingencia ambiental en el Valle de México; sigue el Doble Hoy No Circula</title>
+    <link href="https://www.excelsior.com.mx/ciudad-de-mexico/contingencia-ambiental-mantiene-martes-8-diciembre-2026-cdmx-edomex" />
+    <id>https://www.excelsior.com.mx/ciudad-de-mexico/contingencia-ambiental-mantiene-martes-8-diciembre-2026-cdmx-edomex</id>
+    <updated>2026-12-08T16:38:04Z</updated>
+    <summary>La CAMe mantiene este martes la contingencia ambiental por ozono en el Valle de México y el Doble Hoy No Circula. Consulta qué autos no circulan hoy.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>"No estamos de acuerdo en que un gobernante deje a su esposa"; Sheinbaum rechaza registro de Mariana Rodríguez en Nuevo León</title>
+    <link href="https://www.eluniversal.com.mx/nacion/no-estamos-de-acuerdo-en-que-un-gobernante-deje-a-su-esposa-sheinbaum-rechaza-registro-de-mariana-rodriguez-en-nuevo-leon/" />
+    <id>https://www.eluniversal.com.mx/nacion/no-estamos-de-acuerdo-en-que-un-gobernante-deje-a-su-esposa-sheinbaum-rechaza-registro-de-mariana-rodriguez-en-nuevo-leon/</id>
+    <updated>2026-12-08T16:26:17Z</updated>
+    <summary>La Presidenta dijo estar en desacuerdo con que familiares directos sean sucesores de las personas en el poder</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Días y horarios confirmados para la Final de la Liga MX; así jugarán Chivas y Cruz Azul</title>
-    <link href="https://www.eluniversal.com.mx/deportes/dias-y-horarios-confirmados-para-la-final-de-la-liga-mx-asi-jugaran-chivas-y-cruz-azul/" />
-    <id>https://www.eluniversal.com.mx/deportes/dias-y-horarios-confirmados-para-la-final-de-la-liga-mx-asi-jugaran-chivas-y-cruz-azul/</id>
-    <updated>2026-12-07T17:25:44Z</updated>
-    <summary>El campeón del Apertura 2026 se definirá entre el primer y segundo lugar de la tabla general</summary>
+    <title>Continúa Fase 1 de contingencia ambiental en CDMX y Edomex; mantienen restricciones por mala calidad del aire</title>
+    <link href="https://www.eluniversal.com.mx/metropoli/continua-fase-1-de-contingencia-ambiental-en-cdmx-y-edomex-mantienen-restricciones-por-mala-calidad-del-aire/" />
+    <id>https://www.eluniversal.com.mx/metropoli/continua-fase-1-de-contingencia-ambiental-en-cdmx-y-edomex-mantienen-restricciones-por-mala-calidad-del-aire/</id>
+    <updated>2026-12-08T16:20:25Z</updated>
+    <summary>Con el objeto de disminuir la exposición de la población al aire contaminado y el riesgo de afectación a su salud</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Jorge Romero protesta durante informe del presidente del TEPJF; despliega lona con la leyenda “no a la sobrerrepresentación”</title>
-    <link href="https://www.eluniversal.com.mx/nacion/jorge-romero-protesta-durante-informe-del-presidente-del-tepjf-despliega-lona-con-la-leyenda-no-a-la-sobrerrepresentacion/" />
-    <id>https://www.eluniversal.com.mx/nacion/jorge-romero-protesta-durante-informe-del-presidente-del-tepjf-despliega-lona-con-la-leyenda-no-a-la-sobrerrepresentacion/</id>
-    <updated>2026-12-07T17:19:09Z</updated>
-    <summary>“Tenemos nuestra última esperanza en el Tribunal Electoral”, dijo el presidente del PAN</summary>
+    <title>FGR puede investigar huachicol fiscal de sexenios anteriores; Sheinbaum resalta recuperación salarial</title>
+    <link href="https://www.excelsior.com.mx/nacional/fgr-puede-investigar-huachicol-fiscal-sexenios-anteriores-sheinbaum-resalta-recuperacion-salarial" />
+    <id>https://www.excelsior.com.mx/nacional/fgr-puede-investigar-huachicol-fiscal-sexenios-anteriores-sheinbaum-resalta-recuperacion-salarial</id>
+    <updated>2026-12-08T15:57:44Z</updated>
+    <summary>La mandataria recordó que el deterioro salarial llegó a tal nivel que México se encontraba por debajo de países como Haití en materia de salario mínimo.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Accidente en la México-Toluca: choque de cuatro vehículos deja lesionados | VIDEO</title>
+    <link href="https://www.excelsior.com.mx/estado-de-mexico/accidente-mexico-toluca-choque-cuatro-vehiculos-deja-lesionados-video" />
+    <id>https://www.excelsior.com.mx/estado-de-mexico/accidente-mexico-toluca-choque-cuatro-vehiculos-deja-lesionados-video</id>
+    <updated>2026-12-08T15:54:25Z</updated>
+    <summary>Un camión presuntamente sin frenos chocó contra vehículos en la México-Toluca, cerca de La Marquesa.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Sheinbaum pide a ministros de la Corte transparentar gastos de viajes oficiales; reitera llamado a la austeridad republicana</title>
+    <link href="https://www.eluniversal.com.mx/nacion/sheinbaum-reitera-llamado-a-la-austeridad-republicana-en-funcionarios-condena-uso-de-cargos-para-obtener-privilegios/" />
+    <id>https://www.eluniversal.com.mx/nacion/sheinbaum-reitera-llamado-a-la-austeridad-republicana-en-funcionarios-condena-uso-de-cargos-para-obtener-privilegios/</id>
+    <updated>2026-12-08T15:53:58Z</updated>
+    <summary>La Presidenta expresó que el recurso público no debe utilizarse para privilegios</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Presidente del PAN protesta contra sobrerrepresentación al cierre del informe del TEPJF</title>
-    <link href="https://www.excelsior.com.mx/nacional/jorge-romero-protesta-sobrerrepresentacion-informe-tepjf-gilberto-batiz" />
-    <id>https://www.excelsior.com.mx/nacional/jorge-romero-protesta-sobrerrepresentacion-informe-tepjf-gilberto-batiz</id>
-    <updated>2026-12-07T17:14:39Z</updated>
-    <summary>Jorge Romero protestó con una manta contra la sobrerrepresentación en el informe de Gilberto Bátiz del TEPJF; el magistrado defendió su independencia.</summary>
+    <title>Diputada francesa Clémence Guettév destaca aumento al salario mínimo en México</title>
+    <link href="https://www.excelsior.com.mx/nacional/salario-minimo-mexico-clemence-guettev" />
+    <id>https://www.excelsior.com.mx/nacional/salario-minimo-mexico-clemence-guettev</id>
+    <updated>2026-12-08T15:24:03Z</updated>
+    <summary>Clémence Guetté destacó el aumento del salario mínimo en México y señaló que la política salarial de Sheinbaum representa una alternativa a los modelos franceses.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Vandalizan seis iglesias en Venezuela tras llamado de obispo a elecciones libres</title>
-    <link href="https://www.excelsior.com.mx/internacional/vandalizan-seis-iglesias-venezuela-tras-llamado-obispo-elecciones-libres" />
-    <id>https://www.excelsior.com.mx/internacional/vandalizan-seis-iglesias-venezuela-tras-llamado-obispo-elecciones-libres</id>
-    <updated>2026-12-07T16:59:13Z</updated>
-    <summary>Entre los inmuebles afectados se encuentra la Catedral de Guanare, además de otras cinco iglesias de Portuguesa.</summary>
+    <title>Incendio en Polanco, evacúan a 100 personas en edificio de Miguel Hidalgo</title>
+    <link href="https://www.excelsior.com.mx/ciudad-de-mexico/incendio-polanco-evacuan-100-personas-edificio-miguel-hidalgo" />
+    <id>https://www.excelsior.com.mx/ciudad-de-mexico/incendio-polanco-evacuan-100-personas-edificio-miguel-hidalgo</id>
+    <updated>2026-12-08T14:49:32Z</updated>
+    <summary>La alcaldía Miguel Hidalgo informó que 12 personas recibieron atención médica por inhalación de humo.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>STPS confirma aumento al salario: esta es la fecha en que aplicará el ajuste</title>
-    <link href="https://www.excelsior.com.mx/nacional/stps-confirma-aumento-salario-es-fecha-que-aplicara-ajuste" />
-    <id>https://www.excelsior.com.mx/nacional/stps-confirma-aumento-salario-es-fecha-que-aplicara-ajuste</id>
-    <updated>2026-12-07T16:57:01Z</updated>
-    <summary>Marath Bolaños explicó que la determinación se logró mediante el diálogo tripartito entre los sectores involucrados, quienes alcanzaron un consenso para establecer el aumento.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>VIDEO: Julián Quiñones anota golazo de 'tijera' en la Champions de Asia</title>
-    <link href="https://www.excelsior.com.mx/deportes/video-julian-quinones-anota-golazo-tijera-champions-asia" />
-    <id>https://www.excelsior.com.mx/deportes/video-julian-quinones-anota-golazo-tijera-champions-asia</id>
-    <updated>2026-12-07T16:46:19Z</updated>
-    <summary>El delantero mexicano anotó su séptimo gol en la campaña con Al Qadsiah tras un remate de 'tijera' que puso por delante a su escuadra ante Al Shamal</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Peso arranca la semana con pérdidas; precio del dólar hoy 7 de diciembre de 2026</title>
-    <link href="https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-7-diciembre-2026" />
-    <id>https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-7-diciembre-2026</id>
-    <updated>2026-12-07T16:27:20Z</updated>
-    <summary>El peso mexicano retrocede 0.48% este lunes y cotiza en 19.8508 por dólar a la espera de la Fed; el Inegi reportó baja en la confianza del consumidor.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Sheinbaum anuncia aumento del 10.5% al salario mínimo para 2027; "fue acuerdo unánime"</title>
-    <link href="https://www.excelsior.com.mx/nacional/sheinbaum-anuncia-aumento-10-5-salario-minimo" />
-    <id>https://www.excelsior.com.mx/nacional/sheinbaum-anuncia-aumento-10-5-salario-minimo</id>
-    <updated>2026-12-07T14:57:11Z</updated>
-    <summary>Con este ajuste, el salario mínimo general pasará a 348.12 pesos diarios, mientras que en la Zona Libre de la Frontera Norte se ubicará en 462.91 pesos al día.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Como parte de su gira nacional, Pedro Haces llama a mejorar salarios y capacitación</title>
-    <link href="https://www.excelsior.com.mx/nacional/pedro-haces-gira-peninsula-yucatan" />
-    <id>https://www.excelsior.com.mx/nacional/pedro-haces-gira-peninsula-yucatan</id>
-    <updated>2026-12-07T14:42:28Z</updated>
-    <summary>Pedro Haces concluyó una gira de tres días por Yucatán, Campeche y Quintana Roo, con encuentros laborales y un llamado a mejorar salarios y capacitación.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Sheinbaum anuncia aumento al salario mínimo para 2027; destaca incremento general de 10.5% y de 5% en zona fronteriza</title>
-    <link href="https://www.eluniversal.com.mx/nacion/sheinbaum-anuncia-aumento-al-salario-minimo-de-2027-destaca-incremento-de-105/" />
-    <id>https://www.eluniversal.com.mx/nacion/sheinbaum-anuncia-aumento-al-salario-minimo-de-2027-destaca-incremento-de-105/</id>
-    <updated>2026-12-07T13:44:00Z</updated>
-    <summary>La Secretaría del Trabajo garantizó que el aumento beneficiará a más de 7 millones de personas</summary>
+    <title>Vinculan a proceso a exgobernador Ángel Aguirre por trata de personas; queda preso en el Altiplano</title>
+    <link href="https://www.eluniversal.com.mx/nacion/vinculan-a-proceso-a-exgobernador-angel-aguirre-por-trata-de-personas-queda-preso-en-el-altiplano/" />
+    <id>https://www.eluniversal.com.mx/nacion/vinculan-a-proceso-a-exgobernador-angel-aguirre-por-trata-de-personas-queda-preso-en-el-altiplano/</id>
+    <updated>2026-12-08T14:20:32Z</updated>
+    <summary>Al exgobernador de Guerrero se le acusa de reclutar a 6 mujeres indígenas para su servicio doméstico</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Padre de Nodal se queda con el 100% del nombre artístico de su hijo hasta 2031; posee 10 marcas en México y EU</title>
-    <link href="https://www.eluniversal.com.mx/espectaculos/christian-nodal-bajo-el-dominio-paterno-hasta-2036/" />
-    <id>https://www.eluniversal.com.mx/espectaculos/christian-nodal-bajo-el-dominio-paterno-hasta-2036/</id>
-    <updated>2026-12-07T12:48:41Z</updated>
-    <summary>Documentos inéditos revelan que Jesús Jaime posee el nombre artístico y diez marcas de su hijo</summary>
+    <title>Vinculan a proceso a Ángel N, exgobernador de Guerrero, por trata laboral</title>
+    <link href="https://www.excelsior.com.mx/nacional/vinculan-proceso-angel-n-exbobernador-guerrero-trata" />
+    <id>https://www.excelsior.com.mx/nacional/vinculan-proceso-angel-n-exbobernador-guerrero-trata</id>
+    <updated>2026-12-08T08:37:12Z</updated>
+    <summary>La investigación señala que mujeres de comunidades amuzgas habrían realizado labores domésticas con jornadas excesivas y bajos salarios; la defensa impugnará la resolución</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Alcaldesa de Valle de Bravo ocultó su patrimonio y gastos; afirmaba encabezar un gobierno transparente</title>
+    <link href="https://www.eluniversal.com.mx/nacion/alcaldesa-de-valle-de-bravo-oculto-su-patrimonio-y-gastos-afirmaba-encabezar-un-gobierno-transparente/" />
+    <id>https://www.eluniversal.com.mx/nacion/alcaldesa-de-valle-de-bravo-oculto-su-patrimonio-y-gastos-afirmaba-encabezar-un-gobierno-transparente/</id>
+    <updated>2026-12-08T07:00:00Z</updated>
+    <summary>Aunque presumía honestidad, Michelle Núñez no subió a la Plataforma Nacional de Transparencia sus declaraciones ni los acuerdos asignados</summary>
     <author>
       <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Sólo el pleno del Senado decidirá si modifica la reforma a los seguros médicos</title>
-    <link href="https://www.excelsior.com.mx/politica/solo-pleno-senado-decidira-si-modifica-reforma-seguros-medicos" />
-    <id>https://www.excelsior.com.mx/politica/solo-pleno-senado-decidira-si-modifica-reforma-seguros-medicos</id>
-    <updated>2026-12-07T08:00:00Z</updated>
-    <summary>Este lunes, el aval en comisiones será de aprobación sin cambios.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Agua y vida en Tenochtitlan: analizan las crisis hídricas del México prehispánico</title>
-    <link href="https://www.excelsior.com.mx/cultura/agua-y-vida-tenochtitlan-analizan-crisis-hidricas-mexico-prehispanico" />
-    <id>https://www.excelsior.com.mx/cultura/agua-y-vida-tenochtitlan-analizan-crisis-hidricas-mexico-prehispanico</id>
-    <updated>2026-12-06T05:36:47Z</updated>
-    <summary>Los arqueólogos Leonardo López Luján y Eduardo Matos Moctezuma presentaron el libro Agua y vida en la cuenca de México: siglos XV-XXI en la 40ª Feria Internacional del Libro de Guadalajara.</summary>
-    <author>
-      <name>Excélsior</name>
     </author>
   </entry>
   <entry>
@@ -245,139 +245,138 @@
     </author>
   </entry>
   <entry>
-    <title>Salario mínimo aumentará 10.5% en 2027; superará los 10 mil pesos mensuales</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/7/salario-minimo-aumentara-105-en-2027-384975.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/7/salario-minimo-aumentara-105-en-2027-384975.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
+    <title>Aseguradoras: reforma a seguros médicos no toca negocio de hospitales</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/8/aseguradoras-reforma-a-seguros-medicos-no-toca-negocio-de-hospitales-385031.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/8/aseguradoras-reforma-a-seguros-medicos-no-toca-negocio-de-hospitales-385031.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>“Mis hijos no merecían esto”</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/7/mis-hijos-no-merecian-esto-la-policia-que-denuncio-a-sus-companeros-384903.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/7/mis-hijos-no-merecian-esto-la-policia-que-denuncio-a-sus-companeros-384903.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
+    <title>Ultraderecha gobernará un estado alemán por primera vez desde la Segunda Guerra Mundial</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/8/extrema-derecha-gobernara-un-estado-en-alemania-por-primera-vez-desde-385056.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/8/extrema-derecha-gobernara-un-estado-en-alemania-por-primera-vez-desde-385056.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Derrames de Pemex y opacidad de Estado: impunidad a 10 meses del desastre en el Golfo</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/7/derrames-de-pemex-y-opacidad-de-estado-impunidad-a-10-meses-del-desastre-en-el-golfo-384954.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/7/derrames-de-pemex-y-opacidad-de-estado-impunidad-a-10-meses-del-desastre-en-el-golfo-384954.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
-    <summary>La ONG Oceana denuncia que, a 10 meses del derrame en el Golfo de México, el Estado evade su responsabilidad, oculta datos y no sanciona ni repara el daño.</summary>
+    <title>Karma Hotel: el acta de Mercado no es consultable y prima de alcaldesa siguió en empresa</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/8/karma-hotel-el-acta-de-mercado-no-es-consultable-y-prima-de-alcaldesa-siguio-en-empresa-385038.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/8/karma-hotel-el-acta-de-mercado-no-es-consultable-y-prima-de-alcaldesa-siguio-en-empresa-385038.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
+    <summary>Mercado Asencio dice que vendió sus acciones en 2020, pero el documento no está disponible; una prima suya siguió como apoderada hasta 2025.</summary>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>El caso Jaime Barrera: impunidad que golpea al periodismo mexicano</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/7/el-caso-jaime-barrera-impunidad-que-golpea-al-periodismo-mexicano-384948.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/7/el-caso-jaime-barrera-impunidad-que-golpea-al-periodismo-mexicano-384948.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
+    <title>La guerra en la coalición oficialista en un proceso adelantado</title>
+    <link href="https://www.proceso.com.mx/reportajes/2026/12/8/la-guerra-en-la-coalicion-oficialista-en-un-proceso-adelantado-384994.html" />
+    <id>https://www.proceso.com.mx/reportajes/2026/12/8/la-guerra-en-la-coalicion-oficialista-en-un-proceso-adelantado-384994.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Papa León XIV visitará Croacia y Eslovenia en mayo, en sus primeros viajes confirmados para 2027</title>
-    <link href="https://www.proceso.com.mx/internacional/2026/12/7/papa-leon-xiv-visitara-croacia-y-eslovenia-en-mayo-384974.html" />
-    <id>https://www.proceso.com.mx/internacional/2026/12/7/papa-leon-xiv-visitara-croacia-y-eslovenia-en-mayo-384974.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
+    <title>Cepeda Salas se enfila a la presidencia vitalicia del SNTE</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/8/cepeda-salas-se-enfila-a-la-presidencia-vitalicia-del-snte-384982.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/8/cepeda-salas-se-enfila-a-la-presidencia-vitalicia-del-snte-384982.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Peso pierde en espera de la decisión de la Fed</title>
-    <link href="https://www.proceso.com.mx/economia/2026/12/7/peso-pierde-en-espera-de-la-decision-de-la-fed-384981.html" />
-    <id>https://www.proceso.com.mx/economia/2026/12/7/peso-pierde-en-espera-de-la-decision-de-la-fed-384981.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
+    <title>Tamaulipas consolida su crecimiento económico; industria y campo superan indicadores nacionales: INEGI</title>
+    <link href="https://www.proceso.com.mx/brand-studio/2026/12/8/tamaulipas-consolida-su-crecimiento-economico-industria-y-campo-superan-indicadores-nacionales-inegi-385069.html" />
+    <id>https://www.proceso.com.mx/brand-studio/2026/12/8/tamaulipas-consolida-su-crecimiento-economico-industria-y-campo-superan-indicadores-nacionales-inegi-385069.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>González Iñárritu, nominado a Mejor Dirección en los Globos de Oro 2027 por “Digger”</title>
-    <link href="https://www.proceso.com.mx/cultura/2026/12/7/gonzalez-inarritu-nominado-a-mejor-direccion-en-los-globos-de-oro-384980.html" />
-    <id>https://www.proceso.com.mx/cultura/2026/12/7/gonzalez-inarritu-nominado-a-mejor-direccion-en-los-globos-de-oro-384980.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
+    <title>“Es nepotismo”: Sheinbaum reprueba que Mariana Rodríguez busque suceder a su esposo Samuel García en NL</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/8/es-nepotismo-sheinbaum-reprueba-que-mariana-rodriguez-busque-suceder-a-su-esposo-samuel-garcia-en-nl-385067.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/8/es-nepotismo-sheinbaum-reprueba-que-mariana-rodriguez-busque-suceder-a-su-esposo-samuel-garcia-en-nl-385067.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Buenos Aires será la invitada de honor en la FIL Guadalajara 2027</title>
-    <link href="https://www.proceso.com.mx/cultura/2026/12/7/buenos-aires-sera-la-invitada-de-honor-en-la-fil-guadalajara-2027-384979.html" />
-    <id>https://www.proceso.com.mx/cultura/2026/12/7/buenos-aires-sera-la-invitada-de-honor-en-la-fil-guadalajara-2027-384979.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
+    <title>Lionel Messi busca recuperar la alegría de jugar futbol tras la muerte de su padre</title>
+    <link href="https://www.proceso.com.mx/deportes/2026/12/8/lionel-messi-busca-recuperar-la-alegria-de-jugar-futbol-tras-la-muerte-de-su-padre-385068.html" />
+    <id>https://www.proceso.com.mx/deportes/2026/12/8/lionel-messi-busca-recuperar-la-alegria-de-jugar-futbol-tras-la-muerte-de-su-padre-385068.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Morena, los escándalos y la necesidad de la sobrerrepresentación</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/7/morena-los-escandalos-y-la-necesidad-de-la-sobrerrepresentacion-384906.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/7/morena-los-escandalos-y-la-necesidad-de-la-sobrerrepresentacion-384906.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
+    <title>Después de la lectura</title>
+    <link href="https://www.proceso.com.mx/opinion/2026/12/8/despues-de-la-lectura-385002.html" />
+    <id>https://www.proceso.com.mx/opinion/2026/12/8/despues-de-la-lectura-385002.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Alessandra Rojo de la Vega presenta su libro “Incómoda” en la FIL Guadalajara</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/7/alessandra-rojo-de-la-vega-presenta-su-libro-incomoda-en-la-fil-384978.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/7/alessandra-rojo-de-la-vega-presenta-su-libro-incomoda-en-la-fil-384978.html</id>
-    <updated>2026-12-07T18:09:14Z</updated>
-    <summary>Acompañada por Consuelo Sáizar y Paola Rojas, la alcaldesa de Cuauhtémoc habló sobre su trayectoria personal, su activismo y los desafíos que ha enfrentado en la vida política.</summary>
+    <title>EN VIVO: Conferencia mañanera de Sheinbaum (081226)</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/8/en-vivo-conferencia-mananera-de-sheinbaum-081226-385054.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/8/en-vivo-conferencia-mananera-de-sheinbaum-081226-385054.html</id>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>Proceso</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Insiste Senador en pedir explicaciones a Morena</title>
-    <link href="https://www.eluniversal.com.mx/opinion/kiosko/insiste-senador-en-pedir-explicaciones-a-morena/" />
-    <id>https://www.eluniversal.com.mx/opinion/kiosko/insiste-senador-en-pedir-explicaciones-a-morena/</id>
-    <updated>2026-12-07T18:09:14Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Grupos vecinales protestarán en el Congreso</title>
-    <link href="https://www.eluniversal.com.mx/opinion/el-caballito/grupos-vecinales-protestaran-en-el-congreso/" />
-    <id>https://www.eluniversal.com.mx/opinion/el-caballito/grupos-vecinales-protestaran-en-el-congreso/</id>
-    <updated>2026-12-07T18:09:14Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>El costo de legislar al vapor</title>
-    <link href="https://www.eluniversal.com.mx/opinion/desbalance/el-costo-de-legislar-al-vapor/" />
-    <id>https://www.eluniversal.com.mx/opinion/desbalance/el-costo-de-legislar-al-vapor/</id>
-    <updated>2026-12-07T18:09:14Z</updated>
-    <author>
-      <name>El Universal</name>
     </author>
   </entry>
   <entry>
     <title>“España y México, condenados a entendernos”: Fernando Vallespín</title>
     <link href="https://www.eluniversal.com.mx/mundo/espana-y-mexico-condenados-a-entendernos-fernando-vallespin/" />
     <id>https://www.eluniversal.com.mx/mundo/espana-y-mexico-condenados-a-entendernos-fernando-vallespin/</id>
-    <updated>2026-12-07T18:09:14Z</updated>
+    <updated>2026-12-08T17:32:04Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Justa protesta</title>
-    <link href="https://www.eluniversal.com.mx/carton/kemchs/justa-protesta/" />
-    <id>https://www.eluniversal.com.mx/carton/kemchs/justa-protesta/</id>
-    <updated>2026-12-07T18:09:14Z</updated>
-    <summary>Cartón de KEMCHS</summary>
+    <title>Guerra contra las drogas: hipocresía</title>
+    <link href="https://www.eluniversal.com.mx/mundo/guerra-contra-las-drogas-hipocresia/" />
+    <id>https://www.eluniversal.com.mx/mundo/guerra-contra-las-drogas-hipocresia/</id>
+    <updated>2026-12-08T17:32:04Z</updated>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Ponen a consejero jurídico de Oaxaca en la mira</title>
+    <link href="https://www.eluniversal.com.mx/opinion/kiosko/ponen-a-consejero-juridico-de-oaxaca-en-la-mira/" />
+    <id>https://www.eluniversal.com.mx/opinion/kiosko/ponen-a-consejero-juridico-de-oaxaca-en-la-mira/</id>
+    <updated>2026-12-08T17:32:04Z</updated>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Primer round en el Congreso capitalino</title>
+    <link href="https://www.eluniversal.com.mx/opinion/el-caballito/primer-round-en-el-congreso-capitalino/" />
+    <id>https://www.eluniversal.com.mx/opinion/el-caballito/primer-round-en-el-congreso-capitalino/</id>
+    <updated>2026-12-08T17:32:04Z</updated>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Agencias negocian modificación del ISR</title>
+    <link href="https://www.eluniversal.com.mx/opinion/desbalance/agencias-negocian-modificacion-del-isr/" />
+    <id>https://www.eluniversal.com.mx/opinion/desbalance/agencias-negocian-modificacion-del-isr/</id>
+    <updated>2026-12-08T17:32:04Z</updated>
+    <summary>Desbalance</summary>
     <author>
       <name>El Universal</name>
     </author>
