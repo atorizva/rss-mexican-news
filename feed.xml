@@ -2,154 +2,154 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Mexican News</title>
   <id>tag:atorizva.github.io,2026:rss-mexican-news</id>
-  <updated>2026-12-16T01:49:10Z</updated>
+  <updated>2026-12-16T16:36:30Z</updated>
   <link href="https://atorizva.github.io/rss-mexican-news/feed.xml" rel="self" />
   <entry>
-    <title>La ruta del dinero en empresas familiares de Samuel García y Rocha; firma jurídica y constructora Chocosa, en la mira de la ASF</title>
-    <link href="https://www.eluniversal.com.mx/nacion/comida-construccion-y-examenes-la-triangulacion-de-recursos-senalada-por-la-asf-claves-en-los-casos-samuel-garcia-rocha-y-la-unam/" />
-    <id>https://www.eluniversal.com.mx/nacion/comida-construccion-y-examenes-la-triangulacion-de-recursos-senalada-por-la-asf-claves-en-los-casos-samuel-garcia-rocha-y-la-unam/</id>
-    <updated>2026-12-16T00:29:48Z</updated>
-    <summary>La Auditoría Superior de la Federación compartió tres esquemas donde detalló a los involucrados y su forma de operar</summary>
+    <title>"Venadean" a cazadores y les decomisan 12 kilos de carne de venado en Yucatán</title>
+    <link href="https://www.excelsior.com.mx/nacional/venadean-cazadores-y-les-decomisan-12-kilos-carne-venado-yucatan" />
+    <id>https://www.excelsior.com.mx/nacional/venadean-cazadores-y-les-decomisan-12-kilos-carne-venado-yucatan</id>
+    <updated>2026-12-16T16:23:20Z</updated>
+    <summary>Tres piezas de carne de venado cola blanca, con un peso aproximado de 12 kilogramos, así como un vehículo presuntamente utilizado para su transporte, fueron asegurados.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Descarta Sheinbaum tratado comercial con Brasil: "no pretendemos sustituir la relación comercial con Estados Unidos", asegura</title>
+    <link href="https://www.eluniversal.com.mx/nacion/descarta-sheinbaum-tratado-comercial-con-brasil-no-pretendemos-sustituir-la-relacion-comercial-con-estados-unidos-asegura/" />
+    <id>https://www.eluniversal.com.mx/nacion/descarta-sheinbaum-tratado-comercial-con-brasil-no-pretendemos-sustituir-la-relacion-comercial-con-estados-unidos-asegura/</id>
+    <updated>2026-12-16T15:55:24Z</updated>
+    <summary>En la reunión de Líderes del G20, la Presidenta sostuvo una reunión trilateral con Luiz Inácio Lula da Silva y con Mark Carney</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Gremio inmobiliario advierte que Ley de Rentas Justas encarecerá alquileres; señala falta de diálogo con autoridades</title>
-    <link href="https://www.eluniversal.com.mx/metropoli/gremio-inmobiliario-advierte-que-nueva-ley-de-rentas-encarecera-alquileres-senalan-falta-de-dialogo-con-autoridades/" />
-    <id>https://www.eluniversal.com.mx/metropoli/gremio-inmobiliario-advierte-que-nueva-ley-de-rentas-encarecera-alquileres-senalan-falta-de-dialogo-con-autoridades/</id>
-    <updated>2026-12-16T00:13:07Z</updated>
-    <summary>La directora de la ADI dijo en entrevista con medios que los gastos de mantenimiento también podrían aumentar</summary>
+    <title>Avalan en Congreso de CDMX Código Fiscal 2027 entre críticas de oposición por agua y servicios</title>
+    <link href="https://www.excelsior.com.mx/ciudad-de-mexico/aprueban-codigo-fiscal-2027-congreso-cdmx-49-votos-reservas-agua" />
+    <id>https://www.excelsior.com.mx/ciudad-de-mexico/aprueban-codigo-fiscal-2027-congreso-cdmx-49-votos-reservas-agua</id>
+    <updated>2026-12-16T15:46:23Z</updated>
+    <summary>El Congreso de CDMX aprobó el Código Fiscal 2027 con 49 votos a favor y 19 en contra, ajuste de 3.77% y 59 reservas rechazadas, en medio de críticas por el agua y servicios.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Sudamérica apunta a un Mundial 2030 histórico: podría contar con hasta ocho selecciones</title>
+    <link href="https://www.excelsior.com.mx/deportes/conmebol-ocho-selecciones-mundial-2030-cupos" />
+    <id>https://www.excelsior.com.mx/deportes/conmebol-ocho-selecciones-mundial-2030-cupos</id>
+    <updated>2026-12-16T15:36:25Z</updated>
+    <summary>La FIFA aprobó seis cupos directos y dos plazas de repechaje para Conmebol. Argentina, Uruguay y Paraguay ya están clasificados como anfitriones.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Demandan a empresas de IA para frenar modelos que pongan en riesgo a la humanidad</title>
+    <link href="https://www.excelsior.com.mx/internacional/demandan-empresas-ia-para-frenar-modelos-que-pongan-riesgo-humanidad" />
+    <id>https://www.excelsior.com.mx/internacional/demandan-empresas-ia-para-frenar-modelos-que-pongan-riesgo-humanidad</id>
+    <updated>2026-12-16T15:24:42Z</updated>
+    <summary>Fiscales de cuatro estados de Estados Unidos demandaron a empresas como OpenAI, Google, Meta y Anthropic para limitar el desarrollo de sistemas de inteligencia artificial considerados de alto riesgo.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>“Es ridículo que me quieran poner al lado de Taddei y de Rocha”: Samuel García; acusa que en la UIF le impidieron entregar pruebas</title>
+    <link href="https://www.eluniversal.com.mx/estados/es-ridiculo-que-me-quieran-poner-al-lado-de-taddei-y-de-rocha-samuel-garcia-solicitara-desbloqueo-de-cuenta-bancaria/" />
+    <id>https://www.eluniversal.com.mx/estados/es-ridiculo-que-me-quieran-poner-al-lado-de-taddei-y-de-rocha-samuel-garcia-solicitara-desbloqueo-de-cuenta-bancaria/</id>
+    <updated>2026-12-16T15:13:38Z</updated>
+    <summary>El mandatario estatal acusó al Gobierno federal y a Morena de intervenir en la contienda por la gubernatura de Nuevo León</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Sheinbaum prevé más inversiones para México tras Cumbre del G20</title>
-    <link href="https://www.excelsior.com.mx/nacional/sheinbaum-preve-mas-inversiones-para-mexico-tras-cumbre-g20" />
-    <id>https://www.excelsior.com.mx/nacional/sheinbaum-preve-mas-inversiones-para-mexico-tras-cumbre-g20</id>
-    <updated>2026-12-15T23:26:29Z</updated>
-    <summary>La presidenta destacó la continuidad de las negociaciones comerciales con Donald Trump y el interés de diversos países por fortalecer sus relaciones económicas con México.</summary>
+    <title>México no busca sustituir relación comercial con EU, afirma Sheinbaum tras acuerdos con Brasil y Canadá</title>
+    <link href="https://www.excelsior.com.mx/nacional/mexico-no-busca-sustituir-relacion-comercial-con-eu-afirma-sheinbaum-tras-acuerdos-con-brasil-y-canada" />
+    <id>https://www.excelsior.com.mx/nacional/mexico-no-busca-sustituir-relacion-comercial-con-eu-afirma-sheinbaum-tras-acuerdos-con-brasil-y-canada</id>
+    <updated>2026-12-16T15:10:32Z</updated>
+    <summary>La presidenta destacó que el T-MEC seguirá durante los próximos 10 años y que existe la posibilidad de renovarlo por otros seis años en cualquier momento de ese periodo.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Sentencian a 25 años de cárcel a feminicida de Araceli en Pachuca</title>
-    <link href="https://www.excelsior.com.mx/nacional/sentencian-25-anos-feminicida-araceli-pachuca" />
-    <id>https://www.excelsior.com.mx/nacional/sentencian-25-anos-feminicida-araceli-pachuca</id>
-    <updated>2026-12-15T22:57:40Z</updated>
-    <summary>Jesús Villegas Gómez recibió 25 años de cárcel por el feminicidio de Araceli, ocurrido en marzo de 2023 en Pachuca.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>México asumirá la presidencia del G20 en 2029; Sheinbaum recibe respaldo de miembros del foro</title>
-    <link href="https://www.eluniversal.com.mx/nacion/mexico-asumira-la-presidencia-del-g20-en-2029-sheinbaum-recibe-respaldo-de-miembros-del-foro/" />
-    <id>https://www.eluniversal.com.mx/nacion/mexico-asumira-la-presidencia-del-g20-en-2029-sheinbaum-recibe-respaldo-de-miembros-del-foro/</id>
-    <updated>2026-12-15T22:50:09Z</updated>
-    <summary>La decisión quedó asentada en la Declaración de Doral, adoptada durante la Cumbre de Líderes del G20 en Miami</summary>
+    <title>"Aquí no hay un asunto político"; Sheinbaum habla sobre congelamiento de cuentas de Samuel García</title>
+    <link href="https://www.eluniversal.com.mx/nacion/aqui-no-hay-un-asunto-politico-sheinbaum-habla-sobre-congelamiento-de-cuentas-de-samuel-garcia/" />
+    <id>https://www.eluniversal.com.mx/nacion/aqui-no-hay-un-asunto-politico-sheinbaum-habla-sobre-congelamiento-de-cuentas-de-samuel-garcia/</id>
+    <updated>2026-12-16T15:08:06Z</updated>
+    <summary>La Presidenta respondió que le corresponde al gobernador de Nuevo León tomar la decisión de si se separa del cargo o no</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Loret revela más nombres en lista negra de la UIF; incluyen a cercanos a Adrián de la Garza y Marina del Pilar</title>
-    <link href="https://www.eluniversal.com.mx/nacion/loret-revela-nombres-de-mas-cuentas-congeladas-por-la-uif-incluyen-a-cercanos-a-de-la-garza-y-marina-del-pilar/" />
-    <id>https://www.eluniversal.com.mx/nacion/loret-revela-nombres-de-mas-cuentas-congeladas-por-la-uif-incluyen-a-cercanos-a-de-la-garza-y-marina-del-pilar/</id>
-    <updated>2026-12-15T22:07:02Z</updated>
-    <summary>Entre la lista, se encuentran empresas señaladas por presuntas irregularidades en contratos municipales</summary>
+    <title>Peso cae y roza las 20 unidades; precio del dólar hoy 16 de diciembre de 2026</title>
+    <link href="https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-16-diciembre-2026" />
+    <id>https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-16-diciembre-2026</id>
+    <updated>2026-12-16T14:51:03Z</updated>
+    <summary>El peso mexicano se depreciaba 0.12% a 19.9120 por dólar este miércoles ante la fortaleza del billete verde y a la espera de la tasa de Banxico.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Cumplimentan segunda orden de captura contra alcaldesa de Malinalco por extorsión</title>
+    <link href="https://www.excelsior.com.mx/estado-de-mexico/marlen-nieto-recibe-segunda-orden-aprehension-por-presunta-extorsion-edomex" />
+    <id>https://www.excelsior.com.mx/estado-de-mexico/marlen-nieto-recibe-segunda-orden-aprehension-por-presunta-extorsion-edomex</id>
+    <updated>2026-12-16T14:41:14Z</updated>
+    <summary>La alcaldesa con licencia permaneció prófuga desde el 4 de diciembre, luego de solicitar licencia a su cargo.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Con PVEM, MC, Morena y PT avalan plasmar en Constitución tope a alza de alquileres en CDMX; inicia debate de Ley de Rentas</title>
+    <link href="https://www.eluniversal.com.mx/metropoli/morena-y-pt-avalan-con-pvem-y-mc-tope-al-alza-de-rentas-en-cdmx-lo-llevan-a-la-constitucion/" />
+    <id>https://www.eluniversal.com.mx/metropoli/morena-y-pt-avalan-con-pvem-y-mc-tope-al-alza-de-rentas-en-cdmx-lo-llevan-a-la-constitucion/</id>
+    <updated>2026-12-16T14:37:01Z</updated>
+    <summary>El dictamen nació de una iniciativa enviada por la jefa de Gobierno, Clara Brugada</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Capturan a “El Zorro”, operador financiero de "Los Chapitos" en Sinaloa</title>
-    <link href="https://www.excelsior.com.mx/nacional/capturan-zorro-operador-financiero-chapitos-sinaloa" />
-    <id>https://www.excelsior.com.mx/nacional/capturan-zorro-operador-financiero-chapitos-sinaloa</id>
-    <updated>2026-12-15T22:04:04Z</updated>
-    <summary>Trabajos de inteligencia militar permitieron detener a “El Zorro” y a otros dos presuntos integrantes del Cártel del Pacífico</summary>
+    <title>Condenan a exmisionero estadounidense por abusar de menores durante 15 años en Haití</title>
+    <link href="https://www.excelsior.com.mx/internacional/condenan-exmisionero-estadounidense-por-abusar-menores-15-anos-haiti" />
+    <id>https://www.excelsior.com.mx/internacional/condenan-exmisionero-estadounidense-por-abusar-menores-15-anos-haiti</id>
+    <updated>2026-12-16T13:13:26Z</updated>
+    <summary>El exmisionero estadounidense Jeriah Mast fue condenado a 33 años de prisión por abusar sexualmente de menores en Haití durante un periodo de aproximadamente 15 años.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Goleada del Manchester City sobre el Bradford para avanzar a Semifinales de la Carabao Cup</title>
-    <link href="https://www.excelsior.com.mx/deportes/goleada-manchester-city-sobre-bradford-para-avanzar-semifinales-carabao-cup" />
-    <id>https://www.excelsior.com.mx/deportes/goleada-manchester-city-sobre-bradford-para-avanzar-semifinales-carabao-cup</id>
-    <updated>2026-12-15T21:56:45Z</updated>
-    <summary>El City no tuvo ninguna piedad sobre el Bradford y lo terminó eliminando de la Carabao Cup con una goleada</summary>
+    <title>Detienen al 'Guacho’, presunto coordinador operativo de los ‘Rojos’ del Cártel del Golfo</title>
+    <link href="https://www.excelsior.com.mx/nacional/detienen-guacho-presunto-coordinador-operativo-rojos-cartel-golfo" />
+    <id>https://www.excelsior.com.mx/nacional/detienen-guacho-presunto-coordinador-operativo-rojos-cartel-golfo</id>
+    <updated>2026-12-16T12:54:53Z</updated>
+    <summary>La captura se realizó durante un recorrido de prevención y vigilancia del delito sobre la carretera Tuxpan-Tampico, en las inmediaciones de Naranjos, Veracruz.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Decomisan arsenal oculto en equipaje en Nuevo León</title>
-    <link href="https://www.excelsior.com.mx/nacional/decomisan-arsenal-oculto-equipaje-nuevo-leon" />
-    <id>https://www.excelsior.com.mx/nacional/decomisan-arsenal-oculto-equipaje-nuevo-leon</id>
-    <updated>2026-12-15T21:35:38Z</updated>
-    <summary>Dos personas fueron detenidas con 14 armas de fuego y más de cinco mil cartuchos en la aduana de Colombia</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Presidenta municipal Malinalco termina su fuga y se entrega a las autoridades</title>
-    <link href="https://www.excelsior.com.mx/estado-de-mexico/marlen-nieto-presidenta-municipal-malinalco-ingresa-prision" />
-    <id>https://www.excelsior.com.mx/estado-de-mexico/marlen-nieto-presidenta-municipal-malinalco-ingresa-prision</id>
-    <updated>2026-12-15T21:20:49Z</updated>
-    <summary>Marlen Nieto, quien está acusada del delito de extorsión, solicitó licencia a su cargo desde el 4 de diciembre</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Fallece ‘Gran Coshisse’, destacado luchador y profesor</title>
-    <link href="https://www.excelsior.com.mx/deportes/fallece-gran-coshisse-destacado-luchador-y-profesor" />
-    <id>https://www.excelsior.com.mx/deportes/fallece-gran-coshisse-destacado-luchador-y-profesor</id>
-    <updated>2026-12-15T21:19:46Z</updated>
-    <summary>El CMLL confirmó el fallecimiento de “Gran Cochisse”, destacado luchador y profesor. Discípulo del “Diablo” Velasco</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Alcaldesa de Malinalco se entrega a la Fiscalía de Edomex; es acusada de extorsión</title>
-    <link href="https://www.eluniversal.com.mx/metropoli/presidenta-de-malinalco-se-entrega-en-la-fiscalia-de-edomex-es-acusada-de-extorsion/" />
-    <id>https://www.eluniversal.com.mx/metropoli/presidenta-de-malinalco-se-entrega-en-la-fiscalia-de-edomex-es-acusada-de-extorsion/</id>
-    <updated>2026-12-15T21:16:12Z</updated>
-    <summary>Agentes de la Fiscalía General de Justicia del Estado de México cumplimentaron una orden de aprehensión en su contra</summary>
+    <title>Opera “Cártel de los Azules” en policía de Michoacán; suman más de 100 expedientes abiertos</title>
+    <link href="https://www.eluniversal.com.mx/estados/opera-cartel-de-los-azules-en-policia-de-michoacan-suman-mas-de-100-expedientes-abiertos/" />
+    <id>https://www.eluniversal.com.mx/estados/opera-cartel-de-los-azules-en-policia-de-michoacan-suman-mas-de-100-expedientes-abiertos/</id>
+    <updated>2026-12-16T08:00:00Z</updated>
+    <summary>Corporaciones de la Secretaría de Seguridad Pública estatal suman 20 denuncias y más de 100 expedientes abiertos contra mandos y elementos por extorsión, robo y abuso de autoridad</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>"No estoy para extorsiones": Delcy Rodríguez pide a la UE parar discusión de sanciones en su contra</title>
-    <link href="https://www.excelsior.com.mx/internacional/no-estoy-para-extorsiones-delcy-rodriguez-pide-ue-parar-discusion-sanciones-contra" />
-    <id>https://www.excelsior.com.mx/internacional/no-estoy-para-extorsiones-delcy-rodriguez-pide-ue-parar-discusion-sanciones-contra</id>
-    <updated>2026-12-15T21:00:29Z</updated>
-    <summary>La UE atenderá la petición de España de aplazar la decisión de retirar a Rodríguez de la lista de sanciones</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Israel Reyes se une a la pretemporada con el América en medio de la polémica por doping</title>
-    <link href="https://www.excelsior.com.mx/deportes/israel-reyes-reporta-con-america-medio-polemica-por-doping" />
-    <id>https://www.excelsior.com.mx/deportes/israel-reyes-reporta-con-america-medio-polemica-por-doping</id>
-    <updated>2026-12-15T19:53:27Z</updated>
-    <summary>Las Águilas del América arrancan la pretemporada; el DT Guillermo Almada contempla a numerosos juveniles para trabajar en el primer equipo durante los próximos días en playa.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Sheinbaum acuerda con Trump ‘conversar pronto para llegar a mejores acuerdos comerciales’</title>
-    <link href="https://www.excelsior.com.mx/nacional/sheinbaum-acuerda-con-trump-conversar-pronto-para-llegar-mejores-acuerdos-comerciales" />
-    <id>https://www.excelsior.com.mx/nacional/sheinbaum-acuerda-con-trump-conversar-pronto-para-llegar-mejores-acuerdos-comerciales</id>
-    <updated>2026-12-15T17:43:18Z</updated>
-    <summary>La Presidenta comparte una foto con el mandatario en el marco del G20</summary>
+    <title>Trump "rechaza totalmente" la regulación mundial de la IA en el G20</title>
+    <link href="https://www.excelsior.com.mx/internacional/trump-rechaza-totalmente-regulacion-mundial-ia-g20" />
+    <id>https://www.excelsior.com.mx/internacional/trump-rechaza-totalmente-regulacion-mundial-ia-g20</id>
+    <updated>2026-12-16T00:25:46Z</updated>
+    <summary>Trump dijo que EU puede regular la IA solo o con uno o dos países líderes, y espera conversar con China.</summary>
     <author>
       <name>Excélsior</name>
     </author>
@@ -245,56 +245,56 @@
     </author>
   </entry>
   <entry>
-    <title>Legisladores sesionan dos horas, se toman la foto... y se van de vacaciones</title>
-    <link href="https://www.proceso.com.mx/nacional/politica/2026/12/15/sesionan-dos-horas-se-toman-la-foto-y-se-van-de-vacaciones-385527.html" />
-    <id>https://www.proceso.com.mx/nacional/politica/2026/12/15/sesionan-dos-horas-se-toman-la-foto-y-se-van-de-vacaciones-385527.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>Samuel García y Álvarez Puga, una millonaria y facturera red familiar</title>
+    <link href="https://www.proceso.com.mx/reportajes/2026/12/16/samuel-garcia-y-alvarez-puga-una-millonaria-y-facturera-red-familiar-385533.html" />
+    <id>https://www.proceso.com.mx/reportajes/2026/12/16/samuel-garcia-y-alvarez-puga-una-millonaria-y-facturera-red-familiar-385533.html</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Tras 21 años, Mario Marín es condenado a seis años de prisión por la tortura de Lydia Cacho</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/15/dan-6-anos-de-prision-a-mario-marin-por-la-tortura-de-lydia-cacho-385517.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/15/dan-6-anos-de-prision-a-mario-marin-por-la-tortura-de-lydia-cacho-385517.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>Alertan por aumento de violencia sexual contra niños y adolescentes</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/16/alertan-por-aumento-de-violencia-sexual-contra-ninos-y-adolescentes-385565.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/16/alertan-por-aumento-de-violencia-sexual-contra-ninos-y-adolescentes-385565.html</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Los jugosos despachos del gobernador de NL: Las ligas de Samuel tocan a los Beltrán Leyva</title>
-    <link href="https://www.proceso.com.mx/reportajes/2026/12/15/los-jugosos-despachos-del-gobernador-de-nl-385525.html" />
-    <id>https://www.proceso.com.mx/reportajes/2026/12/15/los-jugosos-despachos-del-gobernador-de-nl-385525.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
-    <summary>En medio de la crisis política por el congelamiento de cuentas contra Samuel García, Proceso recupera una investigación publicada en septiembre de 2024 que documentó presuntas redes de triangulación de recursos públicos hacia cuentas privadas relacionadas con el gobernador de Nuevo León.</summary>
+    <title>Morena impone en madruguete el Plan General de Desarrollo; oposición advierte de nulidad</title>
+    <link href="https://www.proceso.com.mx/nacional/cdmx/2026/12/16/morena-impone-en-madruguete-el-pgd-oposicion-advierte-de-nulidad-385559.html" />
+    <id>https://www.proceso.com.mx/nacional/cdmx/2026/12/16/morena-impone-en-madruguete-el-pgd-oposicion-advierte-de-nulidad-385559.html</id>
+    <updated>2026-12-16T16:36:30Z</updated>
+    <summary>En maratónica sesión y entre reclamos vecinales, la 4T aprueba a las 5:25 horas de este miércoles el instrumento que regirá la CDMX en las próximas dos décadas.</summary>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>IMEF descarta que México consiga extender por otros 16 años la vigencia del T-MEC en 2027</title>
-    <link href="https://www.proceso.com.mx/economia/2026/12/15/imef-descarta-que-mexico-consiga-extender-por-otros-16-anos-la-vigencia-del-t-mec-en-2027-385516.html" />
-    <id>https://www.proceso.com.mx/economia/2026/12/15/imef-descarta-que-mexico-consiga-extender-por-otros-16-anos-la-vigencia-del-t-mec-en-2027-385516.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>Trump “rechaza totalmente” restringir o sobrerregular la Inteligencia Artificial</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/16/g20-trump-rechaza-totalmente-restringir-o-sobrregular-la-ia-385558.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/16/g20-trump-rechaza-totalmente-restringir-o-sobrregular-la-ia-385558.html</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Museo Frida Kahlo recibe carta que la artista escribió a los 17 años, antes de su accidente</title>
-    <link href="https://www.proceso.com.mx/cultura/2026/12/15/museo-frida-kahlo-recibe-carta-que-la-artista-escribio-a-los-17-anos-antes-de-su-accidente-385519.html" />
-    <id>https://www.proceso.com.mx/cultura/2026/12/15/museo-frida-kahlo-recibe-carta-que-la-artista-escribio-a-los-17-anos-antes-de-su-accidente-385519.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>China amenaza con responder a las fuerzas independentistas de Taiwán que "crucen la línea roja"</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/16/china-amenaza-con-responder-a-las-fuerzas-independentistas-de-taiwan-que-crucen-la-linea-roja-385564.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/16/china-amenaza-con-responder-a-las-fuerzas-independentistas-de-taiwan-que-crucen-la-linea-roja-385564.html</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>América vs Rayadas: Ricardo Arjona retrasa la final de vuelta del Apertura 2026</title>
-    <link href="https://www.proceso.com.mx/deportes/2026/12/15/america-vs-rayadas-ricardo-arjona-retrasa-la-final-de-vuelta-del-apertura-2026-385537.html" />
-    <id>https://www.proceso.com.mx/deportes/2026/12/15/america-vs-rayadas-ricardo-arjona-retrasa-la-final-de-vuelta-del-apertura-2026-385537.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>Peso pierde mientras aumenta la probabilidad de más aranceles por parte de  EU y salida de inversiones</title>
+    <link href="https://www.proceso.com.mx/economia/2026/12/16/peso-pierde-mientras-aumenta-la-probabilidad-de-mas-aranceles-por-parte-de-eu-y-salida-de-inversiones-385567.html" />
+    <id>https://www.proceso.com.mx/economia/2026/12/16/peso-pierde-mientras-aumenta-la-probabilidad-de-mas-aranceles-por-parte-de-eu-y-salida-de-inversiones-385567.html</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>Proceso</name>
     </author>
@@ -303,16 +303,16 @@
     <title>Descontento de la ciudadanía y partidos políticos</title>
     <link href="https://www.proceso.com.mx/opinion/2026/12/11/descontento-de-la-ciudadania-y-partidos-politicos-385239.html" />
     <id>https://www.proceso.com.mx/opinion/2026/12/11/descontento-de-la-ciudadania-y-partidos-politicos-385239.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Sheinbaum firma declaración de Doral: asumirá presidencia del G20 en 2029</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/15/sheinbaum-firma-declaracion-de-doral-asumira-presidencia-del-g20-en-2029-385530.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/15/sheinbaum-firma-declaracion-de-doral-asumira-presidencia-del-g20-en-2029-385530.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>Asesinan a aspirante de SOMOS a una alcaldía de Morelos; exigen a Sheinbaum esclarecer el crimen</title>
+    <link href="https://www.proceso.com.mx/nacional/politica/2026/12/16/asesinan-a-aspirante-de-somos-a-una-alcaldia-de-morelos-exigen-a-sheinbaum-esclarecer-el-crimen-385566.html" />
+    <id>https://www.proceso.com.mx/nacional/politica/2026/12/16/asesinan-a-aspirante-de-somos-a-una-alcaldia-de-morelos-exigen-a-sheinbaum-esclarecer-el-crimen-385566.html</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>Proceso</name>
     </author>
@@ -321,63 +321,62 @@
     <title>España: entre el ruido y las urnas</title>
     <link href="https://www.proceso.com.mx/opinion/2026/12/15/espana-entre-el-ruido-y-las-urnas-385467.html" />
     <id>https://www.proceso.com.mx/opinion/2026/12/15/espana-entre-el-ruido-y-las-urnas-385467.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>IMSS alerta por alza en accidentes en moto; en 2025 sumaron 72 mil casos</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/15/imss-alerta-por-alza-en-accidentes-en-moto-en-2025-sumaron-72-mil-casos-385534.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/15/imss-alerta-por-alza-en-accidentes-en-moto-en-2025-sumaron-72-mil-casos-385534.html</id>
-    <updated>2026-12-16T01:49:10Z</updated>
-    <summary>El IMSS registró la atención de 10 mil casos, en los que siete de cada 10 eran trabajadoras o trabajadores afiliados.</summary>
+    <title>EN VIVO: Conferencia mañanera de Sheinbaum (161226)</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/16/en-vivo-conferencia-mananera-de-sheinbaum-161226-385560.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/16/en-vivo-conferencia-mananera-de-sheinbaum-161226-385560.html</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Ucrania y aranceles, al centro del G20</title>
-    <link href="https://www.eluniversal.com.mx/mundo/ucrania-y-aranceles-al-centro-del-g20/" />
-    <id>https://www.eluniversal.com.mx/mundo/ucrania-y-aranceles-al-centro-del-g20/</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>La guerra contra el narcotráfico en la escena teatral mexicana</title>
+    <link href="https://www.eluniversal.com.mx/cultura/la-guerra-contra-el-narcotrafico-en-la-escena-teatral-mexicana/" />
+    <id>https://www.eluniversal.com.mx/cultura/la-guerra-contra-el-narcotrafico-en-la-escena-teatral-mexicana/</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Legisladores de NL tienen “Navidad millonaria”</title>
-    <link href="https://www.eluniversal.com.mx/opinion/kiosko/legisladores-de-nl-tienen-navidad-millonaria/" />
-    <id>https://www.eluniversal.com.mx/opinion/kiosko/legisladores-de-nl-tienen-navidad-millonaria/</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>Diputada busca ir por la capital y cobra como foránea</title>
+    <link href="https://www.eluniversal.com.mx/opinion/kiosko/diputada-busca-ir-por-la-capital-y-cobra-como-foranea/" />
+    <id>https://www.eluniversal.com.mx/opinion/kiosko/diputada-busca-ir-por-la-capital-y-cobra-como-foranea/</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Sesión caliente para hoy en el Congreso de la CDMX</title>
-    <link href="https://www.eluniversal.com.mx/opinion/el-caballito/sesion-caliente-para-hoy-en-el-congreso-de-la-cdmx/" />
-    <id>https://www.eluniversal.com.mx/opinion/el-caballito/sesion-caliente-para-hoy-en-el-congreso-de-la-cdmx/</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>Rubalcava se descarta para ir por Cuajimalpa</title>
+    <link href="https://www.eluniversal.com.mx/opinion/el-caballito/rubalcava-se-descarta-para-ir-por-cuajimalpa/" />
+    <id>https://www.eluniversal.com.mx/opinion/el-caballito/rubalcava-se-descarta-para-ir-por-cuajimalpa/</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Papalote Museo del Niño cambia la Navidad</title>
-    <link href="https://www.eluniversal.com.mx/opinion/crimen-castigo/papalote-museo-del-nino-cambia-la-navidad/" />
-    <id>https://www.eluniversal.com.mx/opinion/crimen-castigo/papalote-museo-del-nino-cambia-la-navidad/</id>
-    <updated>2026-12-16T01:49:10Z</updated>
+    <title>Pemex deberá convencer a la población</title>
+    <link href="https://www.eluniversal.com.mx/opinion/desbalance/pemex-debera-convencer-a-la-poblacion/" />
+    <id>https://www.eluniversal.com.mx/opinion/desbalance/pemex-debera-convencer-a-la-poblacion/</id>
+    <updated>2026-12-16T16:36:30Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Arte en duelo por la violencia de la guerra contra el narco</title>
-    <link href="https://www.eluniversal.com.mx/cultura/arte-en-duelo-por-la-violencia-de-la-guerra-contra-el-narco/" />
-    <id>https://www.eluniversal.com.mx/cultura/arte-en-duelo-por-la-violencia-de-la-guerra-contra-el-narco/</id>
-    <updated>2026-12-16T01:49:10Z</updated>
-    <summary>Expertos ven un cambio de narrativa en la creación a lo largo de 20 años de lucha; fue de documentar los hechos, a acompañar el dolor de la sociedad ante la impunidad</summary>
+    <title>Ausencias en los Premios Nacionales</title>
+    <link href="https://www.eluniversal.com.mx/opinion/crimen-castigo/ausencias-en-los-premios-nacionales/" />
+    <id>https://www.eluniversal.com.mx/opinion/crimen-castigo/ausencias-en-los-premios-nacionales/</id>
+    <updated>2026-12-16T16:36:30Z</updated>
+    <summary>Crimen y Castigo</summary>
     <author>
       <name>El Universal</name>
     </author>
