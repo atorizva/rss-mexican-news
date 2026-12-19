@@ -2,146 +2,146 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Mexican News</title>
   <id>tag:atorizva.github.io,2026:rss-mexican-news</id>
-  <updated>2026-12-18T11:52:39Z</updated>
+  <updated>2026-12-19T11:22:03Z</updated>
   <link href="https://atorizva.github.io/rss-mexican-news/feed.xml" rel="self" />
   <entry>
-    <title>“Crimen penetra cultivo de aguacate e industria”</title>
-    <link href="https://www.eluniversal.com.mx/cartera/crimen-penetra-cultivo-de-aguacate-e-industria/" />
-    <id>https://www.eluniversal.com.mx/cartera/crimen-penetra-cultivo-de-aguacate-e-industria/</id>
-    <updated>2026-12-18T10:51:00Z</updated>
-    <summary>La delincuencia organizada elude controles mediante corrupción e incluso afecta varias ramas del gobierno, incluido el Poder Judicial, alerta el GAFI</summary>
+    <title>¿Qué revisar en casa para prevenir incendios en temporada decembrina?</title>
+    <link href="https://www.excelsior.com.mx/ciudad-de-mexico/que-revisar-casa-para-prevenir-incendios-temporada-decembrina" />
+    <id>https://www.excelsior.com.mx/ciudad-de-mexico/que-revisar-casa-para-prevenir-incendios-temporada-decembrina</id>
+    <updated>2026-12-19T09:04:27Z</updated>
+    <summary>De acuerdo con el Heroico Cuerpo de Bomberos y la Secretaría de Gestión Integral de Riesgos y Protección Civil, pirotecnia, velas, cortos en luces y fugas de gas elevan los siniestros en casa, por lo que llaman a revisar conexiones, apagar adornos y despejar salidas</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>De la revista al algoritmo: cómo la delgadez extrema impacta la salud mental juvenil</title>
+    <link href="https://www.excelsior.com.mx/espectaculos/revista-algoritmo-como-delgadez-extrema-redes-impacta-salud-mental-juvenil" />
+    <id>https://www.excelsior.com.mx/espectaculos/revista-algoritmo-como-delgadez-extrema-redes-impacta-salud-mental-juvenil</id>
+    <updated>2026-12-19T08:51:25Z</updated>
+    <summary>Antes, los ídolos se quedaban en un póster; hoy viven en el celular y moldean hábitos en tiempo real. Especialistas en salud mental, nutrición y moda platicaron con Excélsior sobre el aumento de ansiedad, depresión y trastornos alimentarios en menores</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Escoger entre ser feliz y ser libre; Pedro Galván París (1975)</title>
+    <link href="https://www.excelsior.com.mx/cultura/escoger-entre-ser-feliz-y-ser-libre-pedro-galvan-paris-1975" />
+    <id>https://www.excelsior.com.mx/cultura/escoger-entre-ser-feliz-y-ser-libre-pedro-galvan-paris-1975</id>
+    <updated>2026-12-19T08:47:22Z</updated>
+    <summary>El escritor español propone una saga de cuatro novelas, dos ya publicadas, que cuestiona los alcances del poder, la fe, la manipulación y la tecnología</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Lechicoleo en Tulancingo desploma precio de la leche a 5 pesos</title>
+    <link href="https://www.excelsior.com.mx/nacional/lechicoleo-tulancingo-precio-leche-robada-adulterada" />
+    <id>https://www.excelsior.com.mx/nacional/lechicoleo-tulancingo-precio-leche-robada-adulterada</id>
+    <updated>2026-12-19T08:30:00Z</updated>
+    <summary>Productores de Tulancingo, Hidalgo, denuncian lechicoleo: leche presuntamente robada y adulterada bajó el precio a 5 pesos y dejó pérdidas por 1.5 millones</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Más de 200 exvotos cuentan los milagros atribuidos a la Virgen de la Soledad</title>
+    <link href="https://www.excelsior.com.mx/cultura/mas-200-exvotos-cuentan-milagros-atribuidos-virgen-soledad" />
+    <id>https://www.excelsior.com.mx/cultura/mas-200-exvotos-cuentan-milagros-atribuidos-virgen-soledad</id>
+    <updated>2026-12-19T08:00:00Z</updated>
+    <summary>Con más de 200 piezas, algunas fechadas desde 1711, el recinto reúne testimonios pictóricos de agradecimiento por favores, curaciones y auxilio atribuidos a la Virgen.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Caso Samuel: UIF tiene congelados 1.8 mmdp</title>
+    <link href="https://www.eluniversal.com.mx/nacion/caso-samuel-uif-tiene-congelados-18-mmdp/" />
+    <id>https://www.eluniversal.com.mx/nacion/caso-samuel-uif-tiene-congelados-18-mmdp/</id>
+    <updated>2026-12-19T07:38:20Z</updated>
+    <summary>La dependencia federal revela que son dos personas físicas y dos empresas las involucradas en presuntas irregularidades en Nuevo León</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Cinco millones de mujeres no tendrán aguinaldo</title>
-    <link href="https://www.eluniversal.com.mx/cartera/cinco-millones-de-mujeres-no-tendran-aguinaldo/" />
-    <id>https://www.eluniversal.com.mx/cartera/cinco-millones-de-mujeres-no-tendran-aguinaldo/</id>
-    <updated>2026-12-18T10:43:11Z</updated>
-    <summary>El Inegi encontró que 5.1 millones carecen de prestaciones, un aumento de 84 mil trabajadoras; la distribución desigual de tareas de cuidado las obliga a estar en la informalidad, dice analista</summary>
+    <title>Nace el Instituto de Transparencia de CDMX; Clara Brugada nombrará al titular</title>
+    <link href="https://www.eluniversal.com.mx/metropoli/nace-el-instituto-de-transparencia-de-cdmx-clara-brugada-nombrara-al-titular/" />
+    <id>https://www.eluniversal.com.mx/metropoli/nace-el-instituto-de-transparencia-de-cdmx-clara-brugada-nombrara-al-titular/</id>
+    <updated>2026-12-19T07:20:55Z</updated>
+    <summary>Jefatura de Gobierno tiene 60 días hábiles para nombrar al titular del organismo de transparencia; garantizar el acceso a la información, principal reto: especialistas</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Pérdidas de más de 50% en el campo golpean abasto de jitomate en Chilpancingo</title>
-    <link href="https://www.excelsior.com.mx/nacional/perdidas-mas-50-campo-golpean-abasto-jitomate-chilpancingo" />
-    <id>https://www.excelsior.com.mx/nacional/perdidas-mas-50-campo-golpean-abasto-jitomate-chilpancingo</id>
-    <updated>2026-12-18T09:54:00Z</updated>
-    <summary>Lluvias insuficientes, plagas y una tormenta invernal golpearon parcelas en Azinyahualco; productores reportan cajas de hasta mil 500 pesos y comerciantes advierten caída en ventas y giro a enlatados</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>"Las dos amamos por igual": Zendaya y las lecciones que Chani le dejó en Dune</title>
-    <link href="https://www.excelsior.com.mx/espectaculos/dos-amamos-por-igual-zendaya-y-lecciones-que-chani-le-dejo-dune" />
-    <id>https://www.excelsior.com.mx/espectaculos/dos-amamos-por-igual-zendaya-y-lecciones-que-chani-le-dejo-dune</id>
-    <updated>2026-12-18T09:26:00Z</updated>
-    <summary>La actriz dice que aunque no puede emprender acciones revolucionarias extremas como Chani, es por su trabajo como actriz que trata de mantenerse íntegra con los valores sociales y de la nueva generación</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Repartidor en silla de ruedas compra moto tras apoyo en redes</title>
-    <link href="https://www.excelsior.com.mx/ciudad-de-mexico/repartidor-silla-ruedas-compra-moto-tras-apoyo-redes" />
-    <id>https://www.excelsior.com.mx/ciudad-de-mexico/repartidor-silla-ruedas-compra-moto-tras-apoyo-redes</id>
-    <updated>2026-12-18T09:24:00Z</updated>
-    <summary>Jesús Eduardo Bonilla planea adaptar el vehículo como trimoto para trabajar y acudir al Tecnológico de Tláhuac</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Abusos en la Academia Vivarium Novum saltan al Congreso de Italia</title>
-    <link href="https://www.excelsior.com.mx/nacional/abusos-academia-vivarium-novum-llegan-congreso-italia-prision-preventiva" />
-    <id>https://www.excelsior.com.mx/nacional/abusos-academia-vivarium-novum-llegan-congreso-italia-prision-preventiva</id>
-    <updated>2026-12-18T08:30:00Z</updated>
-    <summary>Diputadas italianas exigen cuentas por los fondos públicos a Vivarium Novum tras confirmarse la prisión preventiva a dos docentes mexicanos en Nápoles.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Brenda Valenzuela propone reformas para búsqueda de desaparecidos</title>
-    <link href="https://www.excelsior.com.mx/nacional/brenda-valenzuela-propone-reformas-para-busqueda-desaparecidos" />
-    <id>https://www.excelsior.com.mx/nacional/brenda-valenzuela-propone-reformas-para-busqueda-desaparecidos</id>
-    <updated>2026-12-18T08:30:00Z</updated>
-    <summary>Brenda Valenzuela, madre de Carlos Emilio Galván Valenzuela, entregó al Senado una iniciativa para que se incluya el reclutamiento forzado en la norma vigente</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Del K-pop a las de siete picos: conoce las piñatas que arrasan este año en la CDMX</title>
-    <link href="https://www.excelsior.com.mx/ciudad-de-mexico/k-pop-siete-picos-conoce-pinatas-que-arrasan-ano-cdmx" />
-    <id>https://www.excelsior.com.mx/ciudad-de-mexico/k-pop-siete-picos-conoce-pinatas-que-arrasan-ano-cdmx</id>
-    <updated>2026-12-18T08:30:00Z</updated>
-    <summary>Combinando motivos navideños y diseños artesanales que van de los 300 a los 4 mil pesos, piñateros llaman a no dejar de apoyar el oficio que sigue apostando por lo hecho a mano con cartón y periódico</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>El Palacio Municipal de Juchitán renace como espacio para el arte y la cultura</title>
-    <link href="https://www.excelsior.com.mx/cultura/palacio-municipal-juchitan-renace-espacio-arte-y-cultura" />
-    <id>https://www.excelsior.com.mx/cultura/palacio-municipal-juchitan-renace-espacio-arte-y-cultura</id>
-    <updated>2026-12-18T08:00:00Z</updated>
-    <summary>Tras nueve años de reconstrucción por el sismo de 2017, el edificio histórico reabrirá sus puertas con una galería y un pequeño museo que albergarán obras de artistas y artesanos zapotecas, además de fotografías del municipio.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Luis Humberto Crosthwaite vuelve a la novela con su obra más autobiográfica</title>
-    <link href="https://www.excelsior.com.mx/cultura/luis-humberto-crosthwaite-vuelve-novela-obra-mas-autobiografica" />
-    <id>https://www.excelsior.com.mx/cultura/luis-humberto-crosthwaite-vuelve-novela-obra-mas-autobiografica</id>
-    <updated>2026-12-18T08:00:00Z</updated>
-    <summary>Tras 16 años sin publicar una novela, el escritor tijuanense presenta "Caballo blanco el mundo", un relato que entre humor, baladas románticas y recuerdos de infancia explora la memoria, la amistad y su propia biografía.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Alistan en Tren Interoceánico seguro de muerte por accidente</title>
-    <link href="https://www.eluniversal.com.mx/nacion/alistan-en-tren-interoceanico-seguro-de-muerte-por-accidente/" />
-    <id>https://www.eluniversal.com.mx/nacion/alistan-en-tren-interoceanico-seguro-de-muerte-por-accidente/</id>
-    <updated>2026-12-18T07:33:38Z</updated>
-    <summary>El ferrocarril alista un contrato que contempla indemnizaciones por fallecimiento accidental, suicidio e incapacidad permanente</summary>
+    <title>Falsas ofertas laborales, la leva en web de adolescentes para el narco</title>
+    <link href="https://www.eluniversal.com.mx/estados/falsas-ofertas-laborales-la-leva-en-web-de-adolescentes-para-el-narco/" />
+    <id>https://www.eluniversal.com.mx/estados/falsas-ofertas-laborales-la-leva-en-web-de-adolescentes-para-el-narco/</id>
+    <updated>2026-12-19T07:00:16Z</updated>
+    <summary>La mayoría de las veces el señuelo es por redes sociales, chats de videojuegos en línea o anuncios pegados en postes en la vía pública y baños públicos, advierten</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Estados, sin plan contra ataques a precandidatos</title>
-    <link href="https://www.eluniversal.com.mx/estados/estados-sin-plan-contra-ataques-a-precandidatos/" />
-    <id>https://www.eluniversal.com.mx/estados/estados-sin-plan-contra-ataques-a-precandidatos/</id>
-    <updated>2026-12-18T07:29:17Z</updated>
-    <summary>Autoridades estatales y electorales advierten que faltan mecanismos de protección para quienes buscan un cargo popular; van seis aspirantes asesinados en cuatro entidades</summary>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Samuel García asegura que un juez le otorgó suspensión para liberar cuentas bloqueadas por la UIF</title>
-    <link href="https://www.excelsior.com.mx/nacional/amuel-garcia-asegura-suspension-amparo-bloqueo-cuentas-uif-nuevo-leon" />
-    <id>https://www.excelsior.com.mx/nacional/amuel-garcia-asegura-suspension-amparo-bloqueo-cuentas-uif-nuevo-leon</id>
-    <updated>2026-12-18T05:08:51Z</updated>
-    <summary>Samuel García afirmó que un juez de distrito ordenó liberar sus cuentas bloqueadas por la UIF tras señalamientos de desvío hacia su despacho.</summary>
+    <title>Mueren tres integrantes de una familia en incendio en Querétaro</title>
+    <link href="https://www.excelsior.com.mx/nacional/incendio-queretaro-mueren-tres-integrantes-familia" />
+    <id>https://www.excelsior.com.mx/nacional/incendio-queretaro-mueren-tres-integrantes-familia</id>
+    <updated>2026-12-19T04:47:10Z</updated>
+    <summary>El incendio de una vivienda en la colonia Bosques del Sol dejó tres personas sin vida, cuatro días después de otro siniestro mortal registrado en Santa Rosa Jáuregui.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Reaparece Aguirre en Houston; Ximena Santaolalla lo acusa de abuso sexual infantil</title>
-    <link href="https://www.eluniversal.com.mx/nacion/reaparece-aguirre-en-houston-ximena-santaolalla-lo-acusa-de-abuso-sexual-infantil/" />
-    <id>https://www.eluniversal.com.mx/nacion/reaparece-aguirre-en-houston-ximena-santaolalla-lo-acusa-de-abuso-sexual-infantil/</id>
-    <updated>2026-12-18T03:00:25Z</updated>
-    <summary>A través de X, el periodista Ciro Gómez Leyva compartió dos fotografías del empresario mexicano acompañado de una mujer</summary>
+    <title>América vence a Rayadas en la Final de Ida; acaricia el Bicampeonato de la Liga Femenil MX</title>
+    <link href="https://www.eluniversal.com.mx/deportes/america-vence-a-rayadas-en-la-final-de-ida-acaricia-el-bicampeonato-de-la-liga-femenil-mx/" />
+    <id>https://www.eluniversal.com.mx/deportes/america-vence-a-rayadas-en-la-final-de-ida-acaricia-el-bicampeonato-de-la-liga-femenil-mx/</id>
+    <updated>2026-12-19T04:07:47Z</updated>
+    <summary>El panorama se oscureció para las de Coapa con las expulsiones de Jana Gutiérrez y Karol Bernal, pero Montserrat Saldívar a segundos del final, amplió la ventaja</summary>
     <author>
       <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Sedena activa Plan DN-III-E en Chihuahua ante temperaturas de 10 grados bajo cero</title>
+    <link href="https://www.excelsior.com.mx/nacional/sedena-activa-plan-dn-iii-e-frio-chihuahua" />
+    <id>https://www.excelsior.com.mx/nacional/sedena-activa-plan-dn-iii-e-frio-chihuahua</id>
+    <updated>2026-12-19T04:06:03Z</updated>
+    <summary>Personal militar distribuirá bebidas calientes, pan y cobijas en cuatro municipios de Chihuahua para proteger a la población vulnerable ante las bajas temperaturas.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Pasan el filtro del INE 20 de 41 perfiles para buscar una diputación federal independiente</title>
+    <link href="https://www.excelsior.com.mx/politica/ine-avala-20-41-aspirantes-candidatura-independiente-diputaciones-2027" />
+    <id>https://www.excelsior.com.mx/politica/ine-avala-20-41-aspirantes-candidatura-independiente-diputaciones-2027</id>
+    <updated>2026-12-19T04:01:26Z</updated>
+    <summary>De 41 solicitudes recibidas por el INE, 20 cumplieron requisitos y tienen hasta febrero de 2027 para reunir el 2% de apoyo ciudadano.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Alcaldesa de Donato Guerra presumía joyas, usar Chanel y Ferragamo; es acusada de peculado</title>
+    <link href="https://www.eluniversal.com.mx/nacion/alcaldesa-de-donato-guerra-presumia-joyas-usar-chanel-y-ferragamo-es-acusada-de-peculado/" />
+    <id>https://www.eluniversal.com.mx/nacion/alcaldesa-de-donato-guerra-presumia-joyas-usar-chanel-y-ferragamo-es-acusada-de-peculado/</id>
+    <updated>2026-12-19T01:21:47Z</updated>
+    <summary>En redes sociales, la funcionaria emanada de Morena presumía aretes, cinturones, relojes, suéteres, entre otras prendas de ropa</summary>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>La UIF bloquea 1,800 mdp de empresas y personas; fue por solicitud de la ASF</title>
+    <link href="https://www.excelsior.com.mx/nacional/uif-inmoviliza-1800-mdp-nuevo-leon-lista-personas-bloqueadas-asf" />
+    <id>https://www.excelsior.com.mx/nacional/uif-inmoviliza-1800-mdp-nuevo-leon-lista-personas-bloqueadas-asf</id>
+    <updated>2026-12-18T16:00:02Z</updated>
+    <summary>Hacienda y la UIF informaron el bloqueo de más de 1,800 mdp a cuatro personas ligadas a Nuevo León, a solicitud de la ASF</summary>
+    <author>
+      <name>Excélsior</name>
     </author>
   </entry>
   <entry>
@@ -245,56 +245,65 @@
     </author>
   </entry>
   <entry>
-    <title>Samuel García dice que cuenta con amparo para desbloquear sus cuentas</title>
-    <link href="https://www.proceso.com.mx/nacional/estados/2026/12/17/samuel-garcia-dice-que-cuenta-con-amparo-para-desbloquear-sus-cuentas-385687.html" />
-    <id>https://www.proceso.com.mx/nacional/estados/2026/12/17/samuel-garcia-dice-que-cuenta-con-amparo-para-desbloquear-sus-cuentas-385687.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <title>UIF congela más de mil 800 millones de pesos a Samuel García y otros tres involucrados en corrupción</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/18/uif-congela-mas-de-mil-800-millones-de-pesos-a-samuel-garcia-y-otros-tres-involucrados-en-corrupcion-385706.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/18/uif-congela-mas-de-mil-800-millones-de-pesos-a-samuel-garcia-y-otros-tres-involucrados-en-corrupcion-385706.html</id>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Banxico mantiene la tasa con último voto disidente de Jonathan Heath</title>
-    <link href="https://www.proceso.com.mx/economia/2026/12/17/banxico-mantiene-la-tasa-con-ultimo-voto-disidente-de-jonathan-heath-385668.html" />
-    <id>https://www.proceso.com.mx/economia/2026/12/17/banxico-mantiene-la-tasa-con-ultimo-voto-disidente-de-jonathan-heath-385668.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <title>Estalla conflicto por el agua en Puebla; pobladores denuncian disparos de policías estatales</title>
+    <link href="https://www.proceso.com.mx/nacional/estados/2026/12/18/estalla-conflicto-por-el-agua-en-puebla-pobladores-denuncian-disparos-de-policias-estatales-385702.html" />
+    <id>https://www.proceso.com.mx/nacional/estados/2026/12/18/estalla-conflicto-por-el-agua-en-puebla-pobladores-denuncian-disparos-de-policias-estatales-385702.html</id>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>México sigue bajo seguimiento intensificado por lavado de dinero; GAFI exhibe fallas del SAT y la UIF frente al narco</title>
-    <link href="https://www.proceso.com.mx/economia/2026/12/17/mexico-sigue-bajo-seguimiento-intensificado-por-lavado-de-dinero-gafi-exhibe-fallas-del-sat-y-la-uif-frente-al-narco-385652.html" />
-    <id>https://www.proceso.com.mx/economia/2026/12/17/mexico-sigue-bajo-seguimiento-intensificado-por-lavado-de-dinero-gafi-exhibe-fallas-del-sat-y-la-uif-frente-al-narco-385652.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
-    <summary>En su evaluación, publicada este 17 de diciembre, el organismo internacional exhibió las deficiencias del Estado mexicano y de la Cuarta Transformación para combatir el lavado de dinero.</summary>
+    <title>Cae la alcaldesa morenista de Donato Guerra por desvío de recursos</title>
+    <link href="https://www.proceso.com.mx/nacional/estados/2026/12/18/cae-la-alcaldesa-morenista-de-donato-guerra-por-desvio-de-recursos-385708.html" />
+    <id>https://www.proceso.com.mx/nacional/estados/2026/12/18/cae-la-alcaldesa-morenista-de-donato-guerra-por-desvio-de-recursos-385708.html</id>
+    <updated>2026-12-19T11:22:03Z</updated>
+    <summary>La detención de Carmen Albarrán ocurre 16 días después de la captura de la alcaldesa de Valle de Bravo, Michelle Núñez. La Auditoría Superior de la Federación presentó denuncias penales por irregularidades en el manejo de recursos públicos en ambos municipios.</summary>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Proceso destapó el caso Samuel García en 2024. La UIF esperó a las campañas para congelarle las cuentas</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/17/proceso-destapo-el-caso-samuel-garcia-en-2024-385595.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/17/proceso-destapo-el-caso-samuel-garcia-en-2024-385595.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <title>Morena da candidaturas en Chiapas a hijos, hermanos y cónyuges de los actuales alcaldes</title>
+    <link href="https://www.proceso.com.mx/nacional/estados/2026/12/18/morena-da-candidaturas-en-chiapas-a-familiares-de-actuales-alcaldes-385736.html" />
+    <id>https://www.proceso.com.mx/nacional/estados/2026/12/18/morena-da-candidaturas-en-chiapas-a-familiares-de-actuales-alcaldes-385736.html</id>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Andrés Gudiño y el trabajo mental detrás del bicampeonato de Cruz Azul</title>
-    <link href="https://www.proceso.com.mx/deportes/2026/12/17/andres-gudino-y-el-trabajo-mental-detras-del-bicampeonato-de-cruz-azul-385666.html" />
-    <id>https://www.proceso.com.mx/deportes/2026/12/17/andres-gudino-y-el-trabajo-mental-detras-del-bicampeonato-de-cruz-azul-385666.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <title>Detienen a exfuncionario de Javier Duarte acusado de desviar más de mil millones de pesos</title>
+    <link href="https://www.proceso.com.mx/nacional/estados/2026/12/18/detienen-a-exfuncionario-de-javier-duarte-acusado-de-desviar-mas-de-mil-millones-de-pesos-385733.html" />
+    <id>https://www.proceso.com.mx/nacional/estados/2026/12/18/detienen-a-exfuncionario-de-javier-duarte-acusado-de-desviar-mas-de-mil-millones-de-pesos-385733.html</id>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Horacio Duarte, el derrumbe</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/18/horacio-duarte-el-derrumbe-385589.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/18/horacio-duarte-el-derrumbe-385589.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <title>El cineasta francés Drouet recupera la Teología de la Liberación, ante el avance de la ultraderecha</title>
+    <link href="https://www.proceso.com.mx/cultura/2026/12/19/el-cineasta-frances-drouet-recupera-la-teologia-de-la-liberacion-ante-el-avance-de-la-ultraderecha-385729.html" />
+    <id>https://www.proceso.com.mx/cultura/2026/12/19/el-cineasta-frances-drouet-recupera-la-teologia-de-la-liberacion-ante-el-avance-de-la-ultraderecha-385729.html</id>
+    <updated>2026-12-19T11:22:03Z</updated>
+    <author>
+      <name>Proceso</name>
+    </author>
+  </entry>
+  <entry>
+    <title>El humanismo mexicano que no protege…</title>
+    <link href="https://www.proceso.com.mx/opinion/2026/12/18/el-humanismo-mexicano-que-no-protege-385678.html" />
+    <id>https://www.proceso.com.mx/opinion/2026/12/18/el-humanismo-mexicano-que-no-protege-385678.html</id>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
@@ -303,53 +312,62 @@
     <title>Morena quiere Nuevo León y va por Samuel García</title>
     <link href="https://www.proceso.com.mx/opinion/2026/12/18/morena-quiere-nuevo-leon-y-va-por-samuel-garcia-385679.html" />
     <id>https://www.proceso.com.mx/opinion/2026/12/18/morena-quiere-nuevo-leon-y-va-por-samuel-garcia-385679.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>De elecciones y transiciones</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/18/de-elecciones-y-transiciones-385670.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/18/de-elecciones-y-transiciones-385670.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <title>Horacio Duarte, el derrumbe</title>
+    <link href="https://www.proceso.com.mx/opinion/2026/12/18/horacio-duarte-el-derrumbe-385589.html" />
+    <id>https://www.proceso.com.mx/opinion/2026/12/18/horacio-duarte-el-derrumbe-385589.html</id>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>La CNDH se enreda en su propia opacidad</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/17/la-cndh-se-enreda-en-su-propia-opacidad-385602.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/17/la-cndh-se-enreda-en-su-propia-opacidad-385602.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <title>La CNTE, jornaleros y desplazados reciben a Sheinbaum en San Quintín</title>
+    <link href="https://www.proceso.com.mx/nacional/estados/2026/12/18/la-cnte-jornaleros-y-desplazados-reciben-a-sheinbaum-en-san-quintin-385732.html" />
+    <id>https://www.proceso.com.mx/nacional/estados/2026/12/18/la-cnte-jornaleros-y-desplazados-reciben-a-sheinbaum-en-san-quintin-385732.html</id>
+    <updated>2026-12-19T11:22:03Z</updated>
+    <summary>Durante la visita a la entidad, el director del IMSS advirtió que habrá multa para patrones que den de baja cada semana a los jornaleros para evitar que acumulen derechos laborales.</summary>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Dante Delgado sale al quite por Samuel García y culpa a Sheinbaum de embestida</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/17/dante-delgado-sale-al-quite-por-samuel-garcia-y-culpa-a-sheinbaum-de-embestida-385684.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/17/dante-delgado-sale-al-quite-por-samuel-garcia-y-culpa-a-sheinbaum-de-embestida-385684.html</id>
-    <updated>2026-12-18T11:52:39Z</updated>
-    <summary>En medio de las investigaciones financieras en su contra y el congelamiento de una de sus cuentas bancarias, Samuel García negó as versiones sobre su supuesto traslado a Texas, Estados Unidos.</summary>
+    <title>Cinco millones de mujeres no tendrán aguinaldo</title>
+    <link href="https://www.eluniversal.com.mx/cartera/cinco-millones-de-mujeres-no-tendran-aguinaldo/" />
+    <id>https://www.eluniversal.com.mx/cartera/cinco-millones-de-mujeres-no-tendran-aguinaldo/</id>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
-      <name>Proceso</name>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Estados, sin plan contra ataques a precandidatos</title>
+    <link href="https://www.eluniversal.com.mx/estados/estados-sin-plan-contra-ataques-a-precandidatos/" />
+    <id>https://www.eluniversal.com.mx/estados/estados-sin-plan-contra-ataques-a-precandidatos/</id>
+    <updated>2026-12-19T11:22:03Z</updated>
+    <author>
+      <name>El Universal</name>
     </author>
   </entry>
   <entry>
     <title>Aceleran ley para promover la construcción de vivienda</title>
     <link href="https://www.eluniversal.com.mx/opinion/el-caballito/aceleran-ley-para-promover-la-construccion-de-vivienda/" />
     <id>https://www.eluniversal.com.mx/opinion/el-caballito/aceleran-ley-para-promover-la-construccion-de-vivienda/</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Ahí viene el tren</title>
-    <link href="https://www.eluniversal.com.mx/opinion/desbalance/ahi-viene-el-tren/" />
-    <id>https://www.eluniversal.com.mx/opinion/desbalance/ahi-viene-el-tren/</id>
-    <updated>2026-12-18T11:52:39Z</updated>
+    <title>Gobierno de la CDMX  retrasa entrega del Archivo Octavio Paz a El Colegio Nacional</title>
+    <link href="https://www.eluniversal.com.mx/cultura/gobierno-de-la-cdmx-retrasa-entrega-del-archivo-octavio-paz-a-el-colegio-nacional/" />
+    <id>https://www.eluniversal.com.mx/cultura/gobierno-de-la-cdmx-retrasa-entrega-del-archivo-octavio-paz-a-el-colegio-nacional/</id>
+    <updated>2026-12-19T11:22:03Z</updated>
     <author>
       <name>El Universal</name>
     </author>
@@ -358,26 +376,8 @@
     <title>Góber de Zacatecas cambia pavos por logros</title>
     <link href="https://www.eluniversal.com.mx/opinion/kiosko/gober-de-zacatecas-cambia-pavos-por-logros/" />
     <id>https://www.eluniversal.com.mx/opinion/kiosko/gober-de-zacatecas-cambia-pavos-por-logros/</id>
-    <updated>2026-12-18T11:52:39Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Política e ideología</title>
-    <link href="https://www.eluniversal.com.mx/carton/kemchs/politica-e-ideologia/" />
-    <id>https://www.eluniversal.com.mx/carton/kemchs/politica-e-ideologia/</id>
-    <updated>2026-12-18T11:52:39Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Cambio de piel</title>
-    <link href="https://www.eluniversal.com.mx/carton/galindo/cambio-de-piel/" />
-    <id>https://www.eluniversal.com.mx/carton/galindo/cambio-de-piel/</id>
-    <updated>2026-12-18T11:52:39Z</updated>
-    <summary>Cartón de Galindo</summary>
+    <updated>2026-12-19T11:22:03Z</updated>
+    <summary>Kiosko</summary>
     <author>
       <name>El Universal</name>
     </author>
