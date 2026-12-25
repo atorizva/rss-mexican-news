@@ -2,144 +2,153 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Mexican News</title>
   <id>tag:atorizva.github.io,2026:rss-mexican-news</id>
-  <updated>2026-12-24T13:04:34Z</updated>
+  <updated>2026-12-25T12:56:03Z</updated>
   <link href="https://atorizva.github.io/rss-mexican-news/feed.xml" rel="self" />
   <entry>
-    <title>Avalancha de lodo en Perú ya deja 61 muertos tras intensas lluvias</title>
-    <link href="https://www.excelsior.com.mx/internacional/avalancha-lodo-peru-deja-61-muertos-tras-intensas-lluvias" />
-    <id>https://www.excelsior.com.mx/internacional/avalancha-lodo-peru-deja-61-muertos-tras-intensas-lluvias</id>
-    <updated>2026-12-24T09:43:54Z</updated>
-    <summary>Al menos 61 personas han muerto por una avalancha de lodo que causaron las intensas lluvias en Perú</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Home office de diputados ha costado 27 mdp en seis años; líderes parlamentarios critican ausentismo</title>
-    <link href="https://www.eluniversal.com.mx/nacion/home-office-de-diputados-ha-costado-27-mdp-en-seis-anos-lideres-parlamentarios-critican-ausentismo/" />
-    <id>https://www.eluniversal.com.mx/nacion/home-office-de-diputados-ha-costado-27-mdp-en-seis-anos-lideres-parlamentarios-critican-ausentismo/</id>
-    <updated>2026-12-24T09:06:38Z</updated>
-    <summary>Instauradas en la pandemia de Covid-19, las sesiones a distancia han propiciado el ausentismo de legisladores en San Lázaro; las iniciativas para eliminar esta modalidad no han prosperado</summary>
+    <title>¿Qué hacer el fin de semana en CDMX?</title>
+    <link href="https://www.eluniversal.com.mx/destinos/que-hacer-el-fin-de-semana-en-cdmx-5-planes-que-incluyen-una-romeria-navidena/" />
+    <id>https://www.eluniversal.com.mx/destinos/que-hacer-el-fin-de-semana-en-cdmx-5-planes-que-incluyen-una-romeria-navidena/</id>
+    <updated>2026-12-25T11:56:09Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Origen de la Navidad: por qué se celebra el 25 de diciembre</title>
-    <link href="https://www.excelsior.com.mx/nacional/nacional-navidad-25-diciembre-edicto-milan-solsticio-yule" />
-    <id>https://www.excelsior.com.mx/nacional/nacional-navidad-25-diciembre-edicto-milan-solsticio-yule</id>
-    <updated>2026-12-24T08:30:00Z</updated>
-    <summary>Descubre por qué la Navidad se celebra el 25 de diciembre: del Edicto de Milán a las Saturnales, el Sol Invictus y el Yule, un experto explica su historia.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Retratos de 2026; fiesta, color y violencia</title>
-    <link href="https://www.eluniversal.com.mx/nacion/2026-en-fotos-de-el-universal/" />
-    <id>https://www.eluniversal.com.mx/nacion/2026-en-fotos-de-el-universal/</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <summary>Una recopilación de las imágenes y los acontecimientos que acapararon la cobertura nacional</summary>
+    <title>Sheinbaum triplica iniciativas de AMLO; duplica reformas constitucionales</title>
+    <link href="https://www.eluniversal.com.mx/nacion/sheinbaum-triplica-iniciativas-de-amlo-duplica-reformas-constitucionales/" />
+    <id>https://www.eluniversal.com.mx/nacion/sheinbaum-triplica-iniciativas-de-amlo-duplica-reformas-constitucionales/</id>
+    <updated>2026-12-25T11:15:24Z</updated>
+    <summary>La Presidenta presentó 102 propuestas en sus primeros 804 días de gobierno, frente a las 31 de su antecesor; además, sus reformas constitucionales tardaron una mediana de 37 días en publicarse, contra 164 días del tabasqueño</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>"Me hizo llorar": Ado habla de cantar 'La gata bajo la lluvia' en español</title>
-    <link href="https://www.excelsior.com.mx/espectaculos/me-hizo-llorar-ado-habla-cantar-gata-bajo-lluvia-espanol" />
-    <id>https://www.excelsior.com.mx/espectaculos/me-hizo-llorar-ado-habla-cantar-gata-bajo-lluvia-espanol</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <summary>Excélsior platicó con la cantante japonesa de su nuevo disco de cóvers, que incluye el famoso tema triste de Rocío Dúrcal y sobre su experiencia con el español</summary>
+    <title>Se resisten el embate chino a punta de oficio; tradición poblana</title>
+    <link href="https://www.excelsior.com.mx/nacional/resisten-embate-chino-punta-oficio-tradicion-poblana" />
+    <id>https://www.excelsior.com.mx/nacional/resisten-embate-chino-punta-oficio-tradicion-poblana</id>
+    <updated>2026-12-25T09:28:52Z</updated>
+    <summary>Con 400 talleres heredados de generación en generación, artesanos de Tepeaca defienden el molde y la pintura a mano frente a las figuras importadas</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Se aferran a curul 415 diputados federales; plazo vence el 3 de enero</title>
-    <link href="https://www.excelsior.com.mx/politica/415-diputados-formalizan-intencion-reelegirse-san-lazaro" />
-    <id>https://www.excelsior.com.mx/politica/415-diputados-formalizan-intencion-reelegirse-san-lazaro</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <summary>A diez días del cierre de cartas de intención, la mayoría de las bancadas busca repetir en 2027, mientras Rubén Moreira advierte pendientes en el artículo 123 y en el relevo del INE</summary>
+    <title>Exhiben ángeles novohispanos en oro, seda y barroco; Museo Nacional del Virreinato</title>
+    <link href="https://www.excelsior.com.mx/cultura/exhiben-angeles-novohispanos-oro-seda-y-barroco-museo-nacional-virreinato" />
+    <id>https://www.excelsior.com.mx/cultura/exhiben-angeles-novohispanos-oro-seda-y-barroco-museo-nacional-virreinato</id>
+    <updated>2026-12-25T09:08:22Z</updated>
+    <summary>La exposición Ángeles de oro y seda en la Nueva España reúne 31 pinturas, esculturas y textiles del siglo</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Grecia Quiroz presenta manifestación de intención como aspirante independiente a gubernatura</title>
-    <link href="https://www.excelsior.com.mx/nacional/grecia-quiroz-presenta-manifestacion-intencion-como-aspirante-independiente-gubernatura" />
-    <id>https://www.excelsior.com.mx/nacional/grecia-quiroz-presenta-manifestacion-intencion-como-aspirante-independiente-gubernatura</id>
-    <updated>2026-12-24T07:08:23Z</updated>
-    <summary>Grecia Quiroz García, presidenta municipal de Uruapan, acudió al Instituto Electoral de Michoacán para entregar su manifestación de intención como aspirante independiente a la gubernatura</summary>
+    <title>Senadores trabajaron solo 15 días en el pleno y ganan 14 veces el salario mínimo</title>
+    <link href="https://www.excelsior.com.mx/nacional/nacional-horas-trabajo-senado-senadores-sesiones-salario" />
+    <id>https://www.excelsior.com.mx/nacional/nacional-horas-trabajo-senado-senadores-sesiones-salario</id>
+    <updated>2026-12-25T08:30:00Z</updated>
+    <summary>Senado de México: 121 horas 30 minutos en el pleno equivalen a 15 días laborales. Conoce cuánto ganan los senadores y qué aprobaron en 33 sesiones</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>¿Resfriado o síndrome del árbol de Navidad?</title>
-    <link href="https://www.excelsior.com.mx/nacional/resfriado-sindrome-arbol-navidad-1" />
-    <id>https://www.excelsior.com.mx/nacional/resfriado-sindrome-arbol-navidad-1</id>
-    <updated>2026-12-24T05:18:36Z</updated>
-    <summary>Algunas personas empezaron a tener congestión nasal, estornudos frecuentes, tos, o los ojos llorosos, quizá no se trate de un resfriado, sino del Síndrome del árbol de Navidad</summary>
+    <title>Naturalismo y secretos en la nueva serie Harry Potter: todo sobre su estreno</title>
+    <link href="https://www.excelsior.com.mx/espectaculos/naturalismo-y-secretos-nueva-serie-harry-potter-todo-estreno" />
+    <id>https://www.excelsior.com.mx/espectaculos/naturalismo-y-secretos-nueva-serie-harry-potter-todo-estreno</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <summary>Excélsior tuvo acceso a una charla con Papa Essiedu (Snape), Janet McTeer (McGonagall) y Luke Thallon (Quirrell) hablan de sus personajes, y otros detalles de la serie</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Fiscalía de la CDMX abre investigación de oficio contra Manelick de la Parra por abuso sexual</title>
-    <link href="https://www.excelsior.com.mx/ciudad-de-mexico/iscalia-cdmx-investiga-oficio-manelick-parra-vargas" />
-    <id>https://www.excelsior.com.mx/ciudad-de-mexico/iscalia-cdmx-investiga-oficio-manelick-parra-vargas</id>
-    <updated>2026-12-24T03:39:51Z</updated>
-    <summary>Bertha Alcalde anunció que la FGJ-CDMX abrió una investigación de oficio y busca contacto con Lucía, Abril y Katina tras acusaciones contra Manelick de la Parra.</summary>
+    <title>Ningún Congreso estatal cumple en tiempo los plazos de reformas federales</title>
+    <link href="https://www.excelsior.com.mx/politica/congreso-estatal-cumple-tiempo-plazos-reformas-federales" />
+    <id>https://www.excelsior.com.mx/politica/congreso-estatal-cumple-tiempo-plazos-reformas-federales</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <summary>Un seguimiento del Senado revela que las 32 entidades registran rezagos en la armonización de 15 reformas aprobadas entre 2024 y octubre de 2026; Veracruz encabeza con 46.6%.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Bertha Alcalde anuncia investigación de oficio por caso Manelick de la Parra; reconoce a Lucía, Abril y Katina por alzar la voz</title>
-    <link href="https://www.eluniversal.com.mx/metropoli/bertha-alcalde-anuncia-investigacion-de-oficio-por-caso-manelick-de-la-parra-reconoce-a-lucia-abril-y-katina-por-alzar-la-voz/" />
-    <id>https://www.eluniversal.com.mx/metropoli/bertha-alcalde-anuncia-investigacion-de-oficio-por-caso-manelick-de-la-parra-reconoce-a-lucia-abril-y-katina-por-alzar-la-voz/</id>
-    <updated>2026-12-24T03:28:51Z</updated>
-    <summary>Vía redes sociales, la fiscal capitalina expresó que “romper el silencio abre el camino para que otras víctimas puedan hacerlo”</summary>
+    <title>Del Sol Invictus a Belén: el origen de las fechas de la Navidad</title>
+    <link href="https://www.excelsior.com.mx/nacional/sol-invictus-belen-origen-fechas-navidad" />
+    <id>https://www.excelsior.com.mx/nacional/sol-invictus-belen-origen-fechas-navidad</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <summary>La fijación del 25 de diciembre en el siglo IV convivió con cálculos previos, calendarios distintos y procesos de sincretismo</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>La DreamHouse de Barbie que puedes visitar en CDMX antes de los Reyes Magos</title>
+    <link href="https://www.excelsior.com.mx/espectaculos/dreamhouse-barbie-puedes-visitar-cdmx-reyes-magos" />
+    <id>https://www.excelsior.com.mx/espectaculos/dreamhouse-barbie-puedes-visitar-cdmx-reyes-magos</id>
+    <updated>2026-12-25T06:00:00Z</updated>
+    <summary>El recorrido por la casita de la muñeca podría darte ideas para los próximos regalos que podrían incluir en la cartita a Melchor, Gaspar y Baltazar</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Mazatlán vive jornada violenta en Nochebuena; asesinan a una mujer, hieren a tres y balean un autobús</title>
+    <link href="https://www.eluniversal.com.mx/estados/mazatlan-vive-jornada-violenta-en-nochebuena-asesinan-a-una-mujer-hieren-a-tres-y-balean-un-autobus/" />
+    <id>https://www.eluniversal.com.mx/estados/mazatlan-vive-jornada-violenta-en-nochebuena-asesinan-a-una-mujer-hieren-a-tres-y-balean-un-autobus/</id>
+    <updated>2026-12-25T03:06:16Z</updated>
+    <summary>EL UNIVERSAL hace un recuento de reportes policiales en víspera de Navidad</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Morena arrebata 17 alcaldes al PT en Veracruz; se tensa eventual coalición para 2027</title>
-    <link href="https://www.excelsior.com.mx/nacional/17-alcaldes-pt-morena-veracruz-coalicion-2027" />
-    <id>https://www.excelsior.com.mx/nacional/17-alcaldes-pt-morena-veracruz-coalicion-2027</id>
-    <updated>2026-12-24T03:08:48Z</updated>
-    <summary>El pase de 17 ediles del PT a Morena en Veracruz desató críticas del diputado Adrián González Naveda y dejó en el aire la alianza con el PVEM para 2027.</summary>
+    <title>Trump decidirá en dos semanas si ordena una operación militar contra Cuba</title>
+    <link href="https://www.excelsior.com.mx/internacional/trump-decidira-dos-semanas-si-ordena-operacion-militar-contra-cuba" />
+    <id>https://www.excelsior.com.mx/internacional/trump-decidira-dos-semanas-si-ordena-operacion-militar-contra-cuba</id>
+    <updated>2026-12-25T02:03:26Z</updated>
+    <summary>Trump evaluará en dos semanas una posible acción militar contra Cuba; cita a Marco Rubio y aleja un ataque antes de fin de año.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Da a luz joven de 17 años herida en explosión de la GAM; IMSS-Bienestar reporta como grave a cuatro personas</title>
-    <link href="https://www.eluniversal.com.mx/metropoli/da-a-luz-joven-de-17-anos-herida-en-explosion-de-la-gam-imss-bienestar-reporta-como-grave-a-cuatro-personas/" />
-    <id>https://www.eluniversal.com.mx/metropoli/da-a-luz-joven-de-17-anos-herida-en-explosion-de-la-gam-imss-bienestar-reporta-como-grave-a-cuatro-personas/</id>
-    <updated>2026-12-24T02:11:02Z</updated>
-    <summary>El recién nacido ya recibe la atención correspondiente, informó la institución médica</summary>
+    <title>Extraditan de España a cura de los Legionarios de Cristo; es acusado de abuso sexual infantil</title>
+    <link href="https://www.eluniversal.com.mx/nacion/extraditan-de-espana-a-sacerdote-de-los-legionarios-de-cristo-es-acusado-de-abuso-sexual-infantil-en-jalisco/" />
+    <id>https://www.eluniversal.com.mx/nacion/extraditan-de-espana-a-sacerdote-de-los-legionarios-de-cristo-es-acusado-de-abuso-sexual-infantil-en-jalisco/</id>
+    <updated>2026-12-24T22:35:19Z</updated>
+    <summary>El sacerdote fue detenido en España en marzo pasado, tras una notificación roja de Interpol México</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Escritor de "Expediente Is 34:14" agradece apoyo; reconocen que fue absurdo y estamos de vuelta, dice</title>
-    <link href="https://www.eluniversal.com.mx/cultura/liberan-y-retiran-acusacion-de-apologia-del-delito-contra-escritor-en-jalisco-pide-garantizar-la-libertad-de-expresion/" />
-    <id>https://www.eluniversal.com.mx/cultura/liberan-y-retiran-acusacion-de-apologia-del-delito-contra-escritor-en-jalisco-pide-garantizar-la-libertad-de-expresion/</id>
-    <updated>2026-12-24T01:11:47Z</updated>
-    <summary>El escritor de “Expediente Is 34:14” agradeció la difusión que se le dio a su caso</summary>
+    <title>Muere joven de 21 años por explosión de pirotecnia en la GAM; dos permanecen hospitalizados en Hospital Rubén Leñero</title>
+    <link href="https://www.eluniversal.com.mx/metropoli/muere-joven-de-21-anos-por-explosion-de-pirotecnia-en-la-gam-dos-permanecen-hospitalizados/" />
+    <id>https://www.eluniversal.com.mx/metropoli/muere-joven-de-21-anos-por-explosion-de-pirotecnia-en-la-gam-dos-permanecen-hospitalizados/</id>
+    <updated>2026-12-24T21:10:26Z</updated>
+    <summary>El incidente ocurrió el miércoles 23 de diciembre, cuando un vehículo que transportaba material pirotécnico y formaba parte de un cortejo fúnebre</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Sheinbaum desea felices fiestas; no habrá conferencia matutina el 31 de diciembre ni el 1 de enero</title>
-    <link href="https://www.excelsior.com.mx/nacional/sheinbaum-felices-fiestas-pausas-mananera-navidad-2026-2027" />
-    <id>https://www.excelsior.com.mx/nacional/sheinbaum-felices-fiestas-pausas-mananera-navidad-2026-2027</id>
-    <updated>2026-12-23T18:09:55Z</updated>
-    <summary>Claudia Sheinbaum pasará Navidad en CDMX, llama a la unidad familiar y confirma días sin conferencia matutina en fin de año.</summary>
+    <title>Ejército de EU apoyará en la aplicación de la ley de inmigración con aviones y tropas; autoriza nueve vuelos semanales</title>
+    <link href="https://www.eluniversal.com.mx/mundo/ejercito-de-eu-apoyara-en-la-aplicacion-de-la-ley-de-inmigracion-con-aviones-y-tropas-autoriza-nueve-vuelos-semanales/" />
+    <id>https://www.eluniversal.com.mx/mundo/ejercito-de-eu-apoyara-en-la-aplicacion-de-la-ley-de-inmigracion-con-aviones-y-tropas-autoriza-nueve-vuelos-semanales/</id>
+    <updated>2026-12-24T20:43:19Z</updated>
+    <summary>Memorándums revelan relación estrecha entre los departamentos de Guerra y el de Seguridad Nacional; aprueba 800 horas de vuelo militar para estas operaciones</summary>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>2026, el peor año en robo de criptomonedas; golpe a Binance concentra 65%</title>
+    <link href="https://www.excelsior.com.mx/finanzas/ano-record-robo-criptomonedas-corea-norte-mayor-amenaza-2026" />
+    <id>https://www.excelsior.com.mx/finanzas/ano-record-robo-criptomonedas-corea-norte-mayor-amenaza-2026</id>
+    <updated>2026-12-24T17:40:43Z</updated>
+    <summary>Los atacantes vinculados a Corea del Norte sólo estuvieron detrás de uno de cada siete ciberataques</summary>
     <author>
       <name>Excélsior</name>
     </author>
@@ -245,29 +254,38 @@
     </author>
   </entry>
   <entry>
-    <title>Fiscalía CDMX inicia investigación de oficio por acusaciones contra Manelick de la Parra</title>
-    <link href="https://www.proceso.com.mx/nacional/cdmx/2026/12/23/fiscalia-inicia-investigacion-de-oficio-por-caso-manelick-de-la-parra-386017.html" />
-    <id>https://www.proceso.com.mx/nacional/cdmx/2026/12/23/fiscalia-inicia-investigacion-de-oficio-por-caso-manelick-de-la-parra-386017.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <title>Claudia Sheinbaum dedica felicitación de Navidad a migrantes en EU</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/24/claudia-sheinbaum-dedica-felicitacion-de-navidad-a-migrantes-en-eu-386060.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/24/claudia-sheinbaum-dedica-felicitacion-de-navidad-a-migrantes-en-eu-386060.html</id>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>¡Qué pague más!”: Boric está a favor de que Carlos Slim pague más impuestos en México</title>
-    <link href="https://www.proceso.com.mx/economia/2026/12/23/que-pague-mas-boric-esta-a-favor-de-que-carlos-slim-pague-mas-impuestos-en-mexico-386012.html" />
-    <id>https://www.proceso.com.mx/economia/2026/12/23/que-pague-mas-boric-esta-a-favor-de-que-carlos-slim-pague-mas-impuestos-en-mexico-386012.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <title>Ejército de EU apoyará a autoridades migratorias en deportación</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/24/ejercito-de-eu-apoyara-a-autoridades-migratorias-en-deportacion-386069.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/24/ejercito-de-eu-apoyara-a-autoridades-migratorias-en-deportacion-386069.html</id>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Central de Abasto: un contrato de 920 millones de pesos y muchas cuentas sin aclarar sobre casetas de peaje</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/23/central-de-abasto-un-contrato-de-920-millones-y-muchas-cuentas-sin-aclarar-sobre-casetas-de-peaje-385957.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/23/central-de-abasto-un-contrato-de-920-millones-y-muchas-cuentas-sin-aclarar-sobre-casetas-de-peaje-385957.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
-    <summary>Durante el gobierno de Miguel Ángel Mancera, la explotación de 26 casetas de peaje a cargo de N3ERL pasó de un permiso administrativo a un contrato privado, con una reducción de 700 mil pesos mensuales en los pagos de la empresa.</summary>
+    <title>El jitomate amarga la Navidad; Hacienda negocia con supermercados para contener su precio</title>
+    <link href="https://www.proceso.com.mx/economia/2026/12/24/hacienda-negocia-con-supermercados-para-contener-precio-del-jitomate-386073.html" />
+    <id>https://www.proceso.com.mx/economia/2026/12/24/hacienda-negocia-con-supermercados-para-contener-precio-del-jitomate-386073.html</id>
+    <updated>2026-12-25T12:56:03Z</updated>
+    <summary>El gobierno de Sheinbaum acuerda con comerciantes que renuncien a sus ganancias en la venta de este alimento para frenar la inflación.</summary>
+    <author>
+      <name>Proceso</name>
+    </author>
+  </entry>
+  <entry>
+    <title>España extradita a sacerdote de Legionarios de Cristo por presunto abuso sexual infantil agravado</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/24/extraditan-a-sacerdote-de-legionarios-por-abuso-sexual-infantil-386062.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/24/extraditan-a-sacerdote-de-legionarios-por-abuso-sexual-infantil-386062.html</id>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
@@ -276,16 +294,25 @@
     <title>Con mensaje a Morena, PT respalda reelección de Circe Camacho en Xochimilco</title>
     <link href="https://www.proceso.com.mx/nacional/cdmx/2026/12/23/con-mensaje-a-morena-pt-respalda-reeleccion-de-circe-en-xochimilco-386019.html" />
     <id>https://www.proceso.com.mx/nacional/cdmx/2026/12/23/con-mensaje-a-morena-pt-respalda-reeleccion-de-circe-en-xochimilco-386019.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Fiscalía CDMX investiga explosión de pirotecnia en cortejo fúnebre</title>
-    <link href="https://www.proceso.com.mx/nacional/cdmx/2026/12/23/fiscalia-cdmx-investiga-explosion-de-pirotecnia-en-cortejo-funebre-386018.html" />
-    <id>https://www.proceso.com.mx/nacional/cdmx/2026/12/23/fiscalia-cdmx-investiga-explosion-de-pirotecnia-en-cortejo-funebre-386018.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <title>Viajeros en EU enfrentan retrasos en aeropuertos y carreteras inundadas en Nochebuena</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/24/viajeros-en-eu-enfrentan-retrasos-en-aeropuertos-y-carreteras-inundadas-en-nochebuena-386079.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/24/viajeros-en-eu-enfrentan-retrasos-en-aeropuertos-y-carreteras-inundadas-en-nochebuena-386079.html</id>
+    <updated>2026-12-25T12:56:03Z</updated>
+    <author>
+      <name>Proceso</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Inhabilitar no basta: que devuelvan lo robado</title>
+    <link href="https://www.proceso.com.mx/opinion/2026/12/24/inhabilitar-no-basta-que-devuelvan-lo-robado-386011.html" />
+    <id>https://www.proceso.com.mx/opinion/2026/12/24/inhabilitar-no-basta-que-devuelvan-lo-robado-386011.html</id>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
@@ -294,89 +321,61 @@
     <title>La Navidad y la crisis</title>
     <link href="https://www.proceso.com.mx/opinion/2026/12/24/la-navidad-y-la-crisis-386006.html" />
     <id>https://www.proceso.com.mx/opinion/2026/12/24/la-navidad-y-la-crisis-386006.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Mariana Rodríguez: qué estudió, cargos ocupados y controversias</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/24/mariana-rodriguez-que-estudio-cargos-ocupados-y-controversias-385985.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/24/mariana-rodriguez-que-estudio-cargos-ocupados-y-controversias-385985.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <title>Chernóbil de la IA: por qué los investigadores de seguridad abandonan OpenAI, Anthropic y Google de cara a 2027</title>
+    <link href="https://www.proceso.com.mx/opinion/2026/12/24/chernobil-de-la-ia-por-que-los-investigadores-de-seguridad-abandonan-openai-anthropic-y-google-de-cara-a-2027-385983.html" />
+    <id>https://www.proceso.com.mx/opinion/2026/12/24/chernobil-de-la-ia-por-que-los-investigadores-de-seguridad-abandonan-openai-anthropic-y-google-de-cara-a-2027-385983.html</id>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>"Una carta para Santa"</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/23/una-carta-para-santa-385949.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/23/una-carta-para-santa-385949.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
-    <author>
-      <name>Proceso</name>
-    </author>
-  </entry>
-  <entry>
-    <title>1994: el año de la crisis política mexicana</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/23/1994-el-ano-de-la-crisis-politica-mexicana-385943.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/23/1994-el-ano-de-la-crisis-politica-mexicana-385943.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
-    <author>
-      <name>Proceso</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Las portadas de Proceso</title>
+    <title>Las portadas del año</title>
     <link href="https://www.proceso.com.mx/reportajes/2026/12/23/las-portadas-de-proceso-385992.html" />
     <id>https://www.proceso.com.mx/reportajes/2026/12/23/las-portadas-de-proceso-385992.html</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Fallas técnicas y reclamos en candidaturas guindas</title>
-    <link href="https://www.eluniversal.com.mx/opinion/el-caballito/fallas-tecnicas-y-reclamos-en-candidaturas-guindas/" />
-    <id>https://www.eluniversal.com.mx/opinion/el-caballito/fallas-tecnicas-y-reclamos-en-candidaturas-guindas/</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <title>Un retrato de 2026</title>
+    <link href="https://www.eluniversal.com.mx/nacion/2026-en-fotos-de-el-universal/" />
+    <id>https://www.eluniversal.com.mx/nacion/2026-en-fotos-de-el-universal/</id>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Una vida creando portales de Navidad</title>
-    <link href="https://www.eluniversal.com.mx/estados/una-vida-creando-portales-de-navidad/" />
-    <id>https://www.eluniversal.com.mx/estados/una-vida-creando-portales-de-navidad/</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <title>Apoya a los Reyes Magos para el regreso a clases; esta tablet con teclado, ratón y lápiz baja de precio</title>
+    <link href="https://www.eluniversal.com.mx/tendencias/apoya-a-los-reyes-magos-para-el-regreso-a-clases-esta-tablet-con-teclado-raton-y-lapiz-baja-de-precio/" />
+    <id>https://www.eluniversal.com.mx/tendencias/apoya-a-los-reyes-magos-para-el-regreso-a-clases-esta-tablet-con-teclado-raton-y-lapiz-baja-de-precio/</id>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Europeos viven un quinto invierno de guerra</title>
-    <link href="https://www.eluniversal.com.mx/mundo/europeos-viven-un-quinto-invierno-de-guerra/" />
-    <id>https://www.eluniversal.com.mx/mundo/europeos-viven-un-quinto-invierno-de-guerra/</id>
-    <updated>2026-12-24T13:04:34Z</updated>
+    <title>Dell Pro 7; una laptop ligera para el trabajo</title>
+    <link href="https://www.eluniversal.com.mx/techbit/dell-pro-7-una-laptop-ligera-para-el-trabajo/" />
+    <id>https://www.eluniversal.com.mx/techbit/dell-pro-7-una-laptop-ligera-para-el-trabajo/</id>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Abarrotan tianguis nocturnos por regalos navideños</title>
-    <link href="https://www.eluniversal.com.mx/metropoli/abarrotan-tianguis-nocturnos-por-regalos-navidenos/" />
-    <id>https://www.eluniversal.com.mx/metropoli/abarrotan-tianguis-nocturnos-por-regalos-navidenos/</id>
-    <updated>2026-12-24T13:04:34Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Postal navideña</title>
-    <link href="https://www.eluniversal.com.mx/carton/kemchs/postal-navidena/" />
-    <id>https://www.eluniversal.com.mx/carton/kemchs/postal-navidena/</id>
-    <updated>2026-12-24T13:04:34Z</updated>
-    <summary>Cartón de KEMCHS</summary>
+    <title>V Fest: celebra el cumpleaños de Tae de BTS en la Torre Latino</title>
+    <link href="https://www.eluniversal.com.mx/destinos/v-fest-celebra-el-cumpleanos-de-tae-de-bts-en-la-torre-latino/" />
+    <id>https://www.eluniversal.com.mx/destinos/v-fest-celebra-el-cumpleanos-de-tae-de-bts-en-la-torre-latino/</id>
+    <updated>2026-12-25T12:56:03Z</updated>
     <author>
       <name>El Universal</name>
     </author>
