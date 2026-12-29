@@ -2,14 +2,183 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Mexican News</title>
   <id>tag:atorizva.github.io,2026:rss-mexican-news</id>
-  <updated>2026-12-28T15:21:15Z</updated>
+  <updated>2026-12-29T14:24:07Z</updated>
   <link href="https://atorizva.github.io/rss-mexican-news/feed.xml" rel="self" />
   <entry>
-    <title>Trump acusa a Cuba de representar una “nueva y mortal amenaza” para Estados Unidos</title>
-    <link href="https://www.excelsior.com.mx/internacional/trump-acusa-cuba-representar-nueva-y-mortal-amenaza-para-estados-unidos" />
-    <id>https://www.excelsior.com.mx/internacional/trump-acusa-cuba-representar-nueva-y-mortal-amenaza-para-estados-unidos</id>
-    <updated>2026-12-28T15:05:42Z</updated>
-    <summary>Donald Trump justificó los ataques militares contra Cuba al acusar a la isla de desarrollar drones ofensivos y colaborar con Rusia, China e Irán.</summary>
+    <title>La 'Mañanera' de Sheinbaum EN VIVO: Temas de la conferencia hoy 29 de diciembre de 2026</title>
+    <link href="https://www.excelsior.com.mx/nacional/mananera-sheinbaum-vivo-temas-conferencia-hoy-29-diciembre-2026" />
+    <id>https://www.excelsior.com.mx/nacional/mananera-sheinbaum-vivo-temas-conferencia-hoy-29-diciembre-2026</id>
+    <updated>2026-12-29T13:48:22Z</updated>
+    <summary>La presidenta Claudia Sheinbaum encabeza su conferencia desde Palacio Nacional en la que aborda temas de relevancia nacional e internacional.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Irán niega haber suministrado drones de ataque a Cuba; acusaciones de EU "son muy antiguas y por desesperación”, dice</title>
+    <link href="https://www.eluniversal.com.mx/mundo/iran-niega-haber-suministrado-drones-de-ataque-a-cuba-acusaciones-de-eu-son-muy-antiguas-y-por-desesperacion-dice/" />
+    <id>https://www.eluniversal.com.mx/mundo/iran-niega-haber-suministrado-drones-de-ataque-a-cuba-acusaciones-de-eu-son-muy-antiguas-y-por-desesperacion-dice/</id>
+    <updated>2026-12-29T13:35:24Z</updated>
+    <summary>Jefe de la diplomacia iraní afirma que "un país que no respeta las leyes constituye en sí mismo una grave amenaza para la paz y la seguridad internacionales”</summary>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Díaz-Canel agradece apoyo de Sheinbaum tras ataque de EU a Cuba; ambos mandatarios hablaron por teléfono</title>
+    <link href="https://www.eluniversal.com.mx/mundo/diaz-canel-agradece-apoyo-de-sheinbaum-tras-ataque-de-eu-a-cuba-ambos-mandatarios-hablaron-por-telefono/" />
+    <id>https://www.eluniversal.com.mx/mundo/diaz-canel-agradece-apoyo-de-sheinbaum-tras-ataque-de-eu-a-cuba-ambos-mandatarios-hablaron-por-telefono/</id>
+    <updated>2026-12-29T13:22:19Z</updated>
+    <summary>La mandataria ofreció a México como "puente de diálogo" para evitar una escalada militar en el Caribe</summary>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Marina desmantela 67 narcolaboratorios en 9 estados durante 2026</title>
+    <link href="https://www.excelsior.com.mx/nacional/marina-desmantela-67-narcolaboratorios-9-estados-2026" />
+    <id>https://www.excelsior.com.mx/nacional/marina-desmantela-67-narcolaboratorios-9-estados-2026</id>
+    <updated>2026-12-29T11:31:29Z</updated>
+    <summary>Sinaloa, Durango, Michoacán y otras seis entidades concentraron las intervenciones contra la infraestructura de producción de drogas.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>México suspende vuelos a Cuba tras ataque de EU; cancelaciones hasta mañana</title>
+    <link href="https://www.excelsior.com.mx/internacional/mexico-suspende-vuelos-cuba-ataque-eu-30-diciembre" />
+    <id>https://www.excelsior.com.mx/internacional/mexico-suspende-vuelos-cuba-ataque-eu-30-diciembre</id>
+    <updated>2026-12-29T09:50:45Z</updated>
+    <summary>Siguiendo las recomendaciones de autoridades aeronáuticas, varias aerolíneas detuvieron los despegues desde la CDMX, Monterrey, Cancún y Mérida</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>EU eleva alerta de viaje a Cuba tras bombardeo y advierte sobre posibles disturbios</title>
+    <link href="https://www.excelsior.com.mx/internacional/eu-eleva-alerta-viaje-cuba-bombardeo-advierte-posibles-disturbios" />
+    <id>https://www.excelsior.com.mx/internacional/eu-eleva-alerta-viaje-cuba-bombardeo-advierte-posibles-disturbios</id>
+    <updated>2026-12-29T09:30:19Z</updated>
+    <summary>La embajada estadunidense pidió a sus ciudadanos permanecer en lugares seguros y evitar concentraciones ante el complejo panorama de seguridad.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Partido Somos busca restar votantes a Morena con primarias abiertas</title>
+    <link href="https://www.excelsior.com.mx/nacional/nacional-partido-somos-14-mil-aspirantes-2027" />
+    <id>https://www.excelsior.com.mx/nacional/nacional-partido-somos-14-mil-aspirantes-2027</id>
+    <updated>2026-12-29T08:30:00Z</updated>
+    <summary>Somos, el nuevo partido, abre primarias ciudadanas con voto desde el celular y un candado contra militantes de Morena. Conoce fechas y cómo participar</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>SEP celebra baja en obesidad infantil; Atlas Mundial no la acredita</title>
+    <link href="https://www.excelsior.com.mx/nacional/mexico-octavo-lugar-obesidad-infantil-atlas-2026-sep" />
+    <id>https://www.excelsior.com.mx/nacional/mexico-octavo-lugar-obesidad-infantil-atlas-2026-sep</id>
+    <updated>2026-12-29T08:30:00Z</updated>
+    <summary>México ocupa el octavo lugar mundial en obesidad infantil, con seis millones de menores. Qué dice el Atlas 2026 y por qué no prueba una baja de casos.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Se sintió fuerte y un olor a quemado, dicen cubanos</title>
+    <link href="https://www.eluniversal.com.mx/mundo/se-sintio-fuerte-y-un-olor-a-quemado-dicen-cubanos/" />
+    <id>https://www.eluniversal.com.mx/mundo/se-sintio-fuerte-y-un-olor-a-quemado-dicen-cubanos/</id>
+    <updated>2026-12-29T08:18:22Z</updated>
+    <summary>El inicio del día estuvo marcado por momentos de confusión entre las personas, quienes intentaban identificar el origen de las detonaciones</summary>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Tras la presión económica, viene la militar: expertos</title>
+    <link href="https://www.eluniversal.com.mx/mundo/tras-la-presion-economica-viene-la-militar-expertos/" />
+    <id>https://www.eluniversal.com.mx/mundo/tras-la-presion-economica-viene-la-militar-expertos/</id>
+    <updated>2026-12-29T08:03:29Z</updated>
+    <summary>Señalan que la Unión Americana no parará hasta ver caer al castrismo</summary>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>No hemos terminado en Cuba: Trump; aquí nadie se rinde, dice Díaz-Canel</title>
+    <link href="https://www.eluniversal.com.mx/mundo/no-hemos-terminado-en-cuba-trump-aqui-nadie-se-rinde-dice-diaz-canel/" />
+    <id>https://www.eluniversal.com.mx/mundo/no-hemos-terminado-en-cuba-trump-aqui-nadie-se-rinde-dice-diaz-canel/</id>
+    <updated>2026-12-29T08:01:07Z</updated>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Restauran museo de Pátzcuaro y descubren grecas azules ocultas en sus murales</title>
+    <link href="https://www.excelsior.com.mx/cultura/restauran-museo-patzcuaro-y-descubren-grecas-azules-ocultas-murales" />
+    <id>https://www.excelsior.com.mx/cultura/restauran-museo-patzcuaro-y-descubren-grecas-azules-ocultas-murales</id>
+    <updated>2026-12-29T08:00:00Z</updated>
+    <summary>Durante la restauración del recinto, especialistas descubrieron grecas en azul oscuro que permanecían ocultas en la pintura mural, además de rehabilitar elementos arquitectónicos de este edificio histórico.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Gertrudis Bocanegra: la espía insurgente que desafió su época</title>
+    <link href="https://www.excelsior.com.mx/cultura/gertrudis-bocanegra-espia-insurgente-que-desafio-epoca" />
+    <id>https://www.excelsior.com.mx/cultura/gertrudis-bocanegra-espia-insurgente-que-desafio-epoca</id>
+    <updated>2026-12-29T08:00:00Z</updated>
+    <summary>La Heroína de Pátzcuaro participó durante siete años en la lucha por la Independencia como espía, informante y correo de los insurgentes; en 2027 será homenajeada por el gobierno federal, a 210 años de su fusilamiento.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Economía cubana tendrá su peor caída desde la pandemia</title>
+    <link href="https://www.eluniversal.com.mx/cartera/economia-cubana-tendra-su-peor-caida-desde-la-pandemia/" />
+    <id>https://www.eluniversal.com.mx/cartera/economia-cubana-tendra-su-peor-caida-desde-la-pandemia/</id>
+    <updated>2026-12-29T07:55:06Z</updated>
+    <summary>Cerrará el año con una contracción de 11.5%, de acuerdo con la Cepal</summary>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Genocidio en Gaza: más de 75 mil palestinos asesinados por Israel desde el inicio de la invasión</title>
+    <link href="https://www.excelsior.com.mx/internacional/genocidio-gaza-mas-75-mil-palestinos-asesinados-por-israel-desde-inicio-invasion" />
+    <id>https://www.excelsior.com.mx/internacional/genocidio-gaza-mas-75-mil-palestinos-asesinados-por-israel-desde-inicio-invasion</id>
+    <updated>2026-12-29T02:39:33Z</updated>
+    <summary>El Ministerio de Salud de Gaza anunció este lunes que 75 mil personas han muerto en el territorio palestino desde el inicio de la guerra entre Israel y...</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>"EU busca que Cuba se convierta en el Mar-a-Lago del Caribe"; debaten sobre ataque a La Habana en mesa de EL UNIVERSAL</title>
+    <link href="https://www.eluniversal.com.mx/mundo/eu-busca-que-cuba-se-convierta-en-el-mar-a-lago-del-caribe-debaten-sobre-ataque-a-la-habana-en-mesa-de-el-universal/" />
+    <id>https://www.eluniversal.com.mx/mundo/eu-busca-que-cuba-se-convierta-en-el-mar-a-lago-del-caribe-debaten-sobre-ataque-a-la-habana-en-mesa-de-el-universal/</id>
+    <updated>2026-12-29T02:17:28Z</updated>
+    <summary>La diplomática cubana, Johana Tablada, acusó al gobierno de Trump de buscar la rendición de la isla y convertirla en un territorio subordinado a sus intereses</summary>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>"Crisis de los misiles cubanos al estilo Temu"; expertos analizan primeras fotos de arsenal de Cuba</title>
+    <link href="https://www.eluniversal.com.mx/mundo/crisis-de-los-misiles-cubanos-al-estilo-temu-expertos-analizan-primeras-fotos-de-arsenal-de-cuba/" />
+    <id>https://www.eluniversal.com.mx/mundo/crisis-de-los-misiles-cubanos-al-estilo-temu-expertos-analizan-primeras-fotos-de-arsenal-de-cuba/</id>
+    <updated>2026-12-28T22:59:53Z</updated>
+    <summary>A través de CNN, expertos analizaron la tecnología de drones y misiles cubanos, compartidos por Trump</summary>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Cuba rechaza diálogo bajo presión y rompe con EU; Díaz-Canel asegura que nunca atacará a otro país</title>
+    <link href="https://www.excelsior.com.mx/internacional/diaz-canel-acusa-estados-unidos-exterminio-cuba-ofrece-dialogo" />
+    <id>https://www.excelsior.com.mx/internacional/diaz-canel-acusa-estados-unidos-exterminio-cuba-ofrece-dialogo</id>
+    <updated>2026-12-28T18:48:12Z</updated>
+    <summary>En un mensaje televisado con uniforme militar, Miguel Díaz-Canel condenó los bombardeos de EU en La Habana, defendió la ruptura diplomática y propuso un diálogo entre iguales.</summary>
     <author>
       <name>Excélsior</name>
     </author>
@@ -19,126 +188,7 @@
     <link href="https://www.eluniversal.com.mx/mundo/por-que-trump-ataco-cuba-esto-es-lo-que-debes-saber-del-bombardeo-limitado/" />
     <id>https://www.eluniversal.com.mx/mundo/por-que-trump-ataco-cuba-esto-es-lo-que-debes-saber-del-bombardeo-limitado/</id>
     <updated>2026-12-28T14:50:28Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Último fin de semana de 2026 registró 106 homicidios dolosos</title>
-    <link href="https://www.excelsior.com.mx/nacional/ultimo-fin-semana-2026-registro-106-homicidios-dolosos" />
-    <id>https://www.excelsior.com.mx/nacional/ultimo-fin-semana-2026-registro-106-homicidios-dolosos</id>
-    <updated>2026-12-28T14:37:39Z</updated>
-    <summary>El Estado de México encabezó las cifras de violencia con 18 asesinatos, seguido de Guanajuato con 14 y Jalisco con 10.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Cuba rompe relaciones diplomáticas con EU tras ataque militar en La Habana</title>
-    <link href="https://www.excelsior.com.mx/internacional/cuba-rompe-relaciones-diplomaticas-con-eu-tras-ataque-militar-habana" />
-    <id>https://www.excelsior.com.mx/internacional/cuba-rompe-relaciones-diplomaticas-con-eu-tras-ataque-militar-habana</id>
-    <updated>2026-12-28T14:29:25Z</updated>
-    <summary>El gobierno de Cuba anunció la ruptura de relaciones diplomáticas con Estados Unidos y convoca a protestas masivas tras un bombardeo ordenado por Donald Trump.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Ataque de EU a Cuba: México siempre será un puente de diálogo, indica Sheinbaum; se mantendrá la ayuda humanitaria, asegura</title>
-    <link href="https://www.eluniversal.com.mx/nacion/ataque-de-eu-a-cuba-mexico-siempre-sera-un-puente-de-dialogo-indica-sheinbaum-se-mantendra-la-ayuda-humanitaria-asegura/" />
-    <id>https://www.eluniversal.com.mx/nacion/ataque-de-eu-a-cuba-mexico-siempre-sera-un-puente-de-dialogo-indica-sheinbaum-se-mantendra-la-ayuda-humanitaria-asegura/</id>
-    <updated>2026-12-28T14:28:29Z</updated>
-    <summary>La Presidenta reiteró el apego de México a la no intervención</summary>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Cuba anuncia ruptura de relaciones diplomáticas con Estados Unidos; busca evitar una escalada militar</title>
-    <link href="https://www.eluniversal.com.mx/mundo/cuba-anuncia-ruptura-de-relaciones-diplomaticas-con-estados-unidos-busca-evitar-una-escalada-militar/" />
-    <id>https://www.eluniversal.com.mx/mundo/cuba-anuncia-ruptura-de-relaciones-diplomaticas-con-estados-unidos-busca-evitar-una-escalada-militar/</id>
-    <updated>2026-12-28T14:16:45Z</updated>
-    <summary>Los líderes cubanos permanecen en el país, afirma el ministro de Relaciones Exteriores de la isla</summary>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>¿Qué le pasó a Lupillo Rivera? Reportan hospitalización de emergencia</title>
-    <link href="https://www.excelsior.com.mx/espectaculos/que-le-paso-lupillo-rivera-reportan-hospitalizacion-emergencia" />
-    <id>https://www.excelsior.com.mx/espectaculos/que-le-paso-lupillo-rivera-reportan-hospitalizacion-emergencia</id>
-    <updated>2026-12-28T13:57:11Z</updated>
-    <summary>Lupillo Rivera habría sido hospitalizado de emergencia en Monterrey Nuevo León. Su salud causa preocupación por el reporte que circula en redes sociales.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Sofía murió tras explosión de pirotecnia en GAM; su bebé continúa hospitalizada</title>
-    <link href="https://www.excelsior.com.mx/ciudad-de-mexico/sofia-murio-tras-explosion-pirotecnia-gam-bebe-continua-hospitalizada" />
-    <id>https://www.excelsior.com.mx/ciudad-de-mexico/sofia-murio-tras-explosion-pirotecnia-gam-bebe-continua-hospitalizada</id>
-    <updated>2026-12-28T13:57:01Z</updated>
-    <summary>Lorena Sofía, de 17 años, falleció tras estar varios días hospitalizada, su bebé nació prematuramente luego del accidente.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>La 'Mañanera' de Sheinbaum EN VIVO: Temas de la conferencia hoy 28 de diciembre de 2026</title>
-    <link href="https://www.excelsior.com.mx/nacional/mananera-sheinbaum-vivo-temas-conferencia-hoy-28-diciembre-2026" />
-    <id>https://www.excelsior.com.mx/nacional/mananera-sheinbaum-vivo-temas-conferencia-hoy-28-diciembre-2026</id>
-    <updated>2026-12-28T13:44:10Z</updated>
-    <summary>La presidenta Claudia Sheinbaum encabeza su conferencia desde Palacio Nacional en la que aborda temas de relevancia nacional e internacional.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>‘Patria o Muerte’, dice el canciller de Cuba al ataque de EU; confirma un herido</title>
-    <link href="https://www.excelsior.com.mx/internacional/patria-muerte-dice-canciller-cuba-ataque-eu-confirma-herido" />
-    <id>https://www.excelsior.com.mx/internacional/patria-muerte-dice-canciller-cuba-ataque-eu-confirma-herido</id>
-    <updated>2026-12-28T13:28:57Z</updated>
-    <summary>El canciller cubano, Bruno Rodríguez Parrilla, difundió el posicionamiento de las autoridades de la Isla.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Tras ataque, embajada de México en Cuba ofrece ayuda consular a connacionales</title>
-    <link href="https://www.excelsior.com.mx/internacional/embajada-pendiente-comunidad-mexicana-cuba" />
-    <id>https://www.excelsior.com.mx/internacional/embajada-pendiente-comunidad-mexicana-cuba</id>
-    <updated>2026-12-28T13:23:04Z</updated>
-    <summary>La Embajada de México en Cuba mantiene comunicación con los connacionales y ofrece asistencia consular tras el ataque militar estadounidense.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Sheinbaum rechaza ataque de EU a Cuba: ‘La fuerza no puede sustituir al derecho’</title>
-    <link href="https://www.excelsior.com.mx/nacional/sheinbaum-rechaza-ataque-eu-cuba-fuerza-no-puede-sustituir-derecho" />
-    <id>https://www.excelsior.com.mx/nacional/sheinbaum-rechaza-ataque-eu-cuba-fuerza-no-puede-sustituir-derecho</id>
-    <updated>2026-12-28T12:47:40Z</updated>
-    <summary>“Demandamos respeto irrestricto a la soberanía y la integridad territorial de Cuba, así como el cese de cualquier acción que amenace la paz”, expuso.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Prensa estatal cubana confirma ataque contra instalaciones en el puerto de La Habana</title>
-    <link href="https://www.excelsior.com.mx/internacional/prensa-estatal-cubana-confirma-ataque-contra-instalaciones-puerto-habana" />
-    <id>https://www.excelsior.com.mx/internacional/prensa-estatal-cubana-confirma-ataque-contra-instalaciones-puerto-habana</id>
-    <updated>2026-12-28T10:57:55Z</updated>
-    <summary>Estados Unidos lanzó un ataque en la madrugada del lunes contra instalaciones del puerto de La Habana</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>EU ataca Cuba; Trump reporta ataque a base militar en La Habana</title>
-    <link href="https://www.eluniversal.com.mx/mundo/donald-trump-confirma-ataque-de-precision-contra-cuba/" />
-    <id>https://www.eluniversal.com.mx/mundo/donald-trump-confirma-ataque-de-precision-contra-cuba/</id>
-    <updated>2026-12-28T07:42:00Z</updated>
-    <summary>En redes sociales, el mandatario estadounidense confirmó la destrucción de instalaciones militares y un astillero naval en el puerto de La Habana; allí, dijo, se desarrollaba armamento</summary>
+    <summary>El mandatario había mencionado que el ataque tenía como bombardeo destruir el programa de drones y misiles de la isla</summary>
     <author>
       <name>El Universal</name>
     </author>
@@ -234,83 +284,83 @@
     </author>
   </entry>
   <entry>
-    <title>Cuba, la tercera intervención militar de Trump en 2026</title>
-    <link href="https://www.proceso.com.mx/internacional/2026/12/28/cuba-la-tercera-intervencion-militar-de-trump-en-2026-386224.html" />
-    <id>https://www.proceso.com.mx/internacional/2026/12/28/cuba-la-tercera-intervencion-militar-de-trump-en-2026-386224.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
+    <title>Sheinbaum y Cuba: seis años de contratos millonarios por el envío de médicos a México</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/29/sheinbaum-y-cuba-seis-anos-de-contratos-millonarios-386308.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/29/sheinbaum-y-cuba-seis-anos-de-contratos-millonarios-386308.html</id>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Cuba rompe relaciones diplomáticas con EU tras el ataque contra La Habana</title>
-    <link href="https://www.proceso.com.mx/internacional/2026/12/28/cuba-rompe-relaciones-diplomaticas-con-eu-tras-el-ataque-contra-la-habana-386225.html" />
-    <id>https://www.proceso.com.mx/internacional/2026/12/28/cuba-rompe-relaciones-diplomaticas-con-eu-tras-el-ataque-contra-la-habana-386225.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
+    <title>Desalojo violento en barrio de moda de CDMX deja a familias sin hogar en fin de año</title>
+    <link href="https://www.proceso.com.mx/nacional/cdmx/2026/12/29/desalojo-violento-en-cdmx-deja-a-familias-sin-hogar-en-fin-de-ano-386309.html" />
+    <id>https://www.proceso.com.mx/nacional/cdmx/2026/12/29/desalojo-violento-en-cdmx-deja-a-familias-sin-hogar-en-fin-de-ano-386309.html</id>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Trump celebra ataque contra Cuba y amenaza con una nueva ofensiva si La Habana responde</title>
-    <link href="https://www.proceso.com.mx/internacional/2026/12/28/trump-celebra-ataque-contra-cuba-y-amenaza-con-una-nueva-ofensiva-386231.html" />
-    <id>https://www.proceso.com.mx/internacional/2026/12/28/trump-celebra-ataque-contra-cuba-y-amenaza-con-una-nueva-ofensiva-386231.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
-    <summary>El mandatario estadunidense justificó la operación militar con el argumento de neutralizar el programa cubano de drones y misiles, acusación que el presidente Miguel Díaz-Canel rechazó.</summary>
+    <title>Gobierno de Trump no identificó a los drones cubanos como una amenaza inminente en un informe de julio</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/29/gobierno-de-trump-no-identifico-a-los-drones-cubanos-como-una-amenaza-inminente-en-un-informe-de-julio-386296.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/29/gobierno-de-trump-no-identifico-a-los-drones-cubanos-como-una-amenaza-inminente-en-un-informe-de-julio-386296.html</id>
+    <updated>2026-12-29T14:24:07Z</updated>
+    <summary>Tras los ataques a Cuba, Trump justificó la ofensiva por la amenaza que representaban los drones y misiles de la isla. Sin embargo, cinco meses antes un informe centró sus advertencias en el espionaje, la infiltración y la subversión ideológica. Desde mayo, funcionarios de EU descartaban una agresión cubana inminente.</summary>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Sería suicida un contraataque de Cuba a EU: Michael Shifter</title>
-    <link href="https://www.proceso.com.mx/internacional/2026/12/28/seria-suicida-un-contraataque-de-cuba-a-eu-michael-shifter-386230.html" />
-    <id>https://www.proceso.com.mx/internacional/2026/12/28/seria-suicida-un-contraataque-de-cuba-a-eu-michael-shifter-386230.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
+    <title>“El gran monstruo de la democracia se ha despertado en Estados Unidos”</title>
+    <link href="https://www.proceso.com.mx/reportajes/2026/12/29/el-gran-monstruo-de-la-democracia-se-ha-despertado-en-estados-unidos-386122.html" />
+    <id>https://www.proceso.com.mx/reportajes/2026/12/29/el-gran-monstruo-de-la-democracia-se-ha-despertado-en-estados-unidos-386122.html</id>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Ataques de Trump contra Cuba dividen a líderes latinoamericanos; Petro llama a una movilización continental</title>
-    <link href="https://www.proceso.com.mx/internacional/2026/12/28/ataques-de-trump-contra-cuba-dividen-a-lideres-latinoamericanos-386226.html" />
-    <id>https://www.proceso.com.mx/internacional/2026/12/28/ataques-de-trump-contra-cuba-dividen-a-lideres-latinoamericanos-386226.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
+    <title>Ronaldo y Messi, despedida internacional de dos mitos que marcaron una era</title>
+    <link href="https://www.proceso.com.mx/deportes/2026/12/29/ronaldo-y-messi-despedida-internacional-de-dos-mitos-que-marcaron-una-era-386293.html" />
+    <id>https://www.proceso.com.mx/deportes/2026/12/29/ronaldo-y-messi-despedida-internacional-de-dos-mitos-que-marcaron-una-era-386293.html</id>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Ataques de Trump contra Cuba ponen en alerta a la aviación internacional; aerolíneas cancelan vuelos</title>
-    <link href="https://www.proceso.com.mx/internacional/2026/12/28/ataques-de-trump-contra-cuba-ponen-en-alerta-a-la-aviacion-internacional-aerolineas-cancelan-vuelos-386232.html" />
-    <id>https://www.proceso.com.mx/internacional/2026/12/28/ataques-de-trump-contra-cuba-ponen-en-alerta-a-la-aviacion-internacional-aerolineas-cancelan-vuelos-386232.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
+    <title>Cuba: El Mirador de la Miseria, crónica de una isla que se apaga</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/28/cuba-el-mirador-de-la-miseria-cronica-de-una-isla-que-se-apaga-386250.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/28/cuba-el-mirador-de-la-miseria-cronica-de-una-isla-que-se-apaga-386250.html</id>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Macron y Le Pen coinciden en rechazar los ataques de Trump contra Cuba; advierten riesgos de una escalada</title>
-    <link href="https://www.proceso.com.mx/internacional/2026/12/28/macron-y-le-pen-coinciden-en-rechazar-los-ataques-de-trump-contra-cuba-386228.html" />
-    <id>https://www.proceso.com.mx/internacional/2026/12/28/macron-y-le-pen-coinciden-en-rechazar-los-ataques-de-trump-contra-cuba-386228.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
+    <title>La OEA evita condenar ataque de Estados Unidos a Cuba y pide “moderación”</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/29/la-oea-evita-condenar-ataque-de-estados-unidos-a-cuba-y-pide-moderacion-386314.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/29/la-oea-evita-condenar-ataque-de-estados-unidos-a-cuba-y-pide-moderacion-386314.html</id>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Mujeres en la ópera: La apariencia física se está imponiendo a la capacidad vocal</title>
-    <link href="https://www.proceso.com.mx/reportajes/2026/12/28/mujeres-en-la-opera-la-apariencia-fisica-se-esta-imponiendo-a-la-capacidad-vocal-386118.html" />
-    <id>https://www.proceso.com.mx/reportajes/2026/12/28/mujeres-en-la-opera-la-apariencia-fisica-se-esta-imponiendo-a-la-capacidad-vocal-386118.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
+    <title>EN VIVO: Conferencia mañanera de Sheinbaum (291226)</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/29/en-vivo-conferencia-mananera-de-sheinbaum-291226-386305.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/29/en-vivo-conferencia-mananera-de-sheinbaum-291226-386305.html</id>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Horacio Duarte y la plaga mexiquense</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/28/horacio-duarte-y-la-plaga-mexiquense-386152.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/28/horacio-duarte-y-la-plaga-mexiquense-386152.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
+    <title>2026: poder, atención e ilusión de control</title>
+    <link href="https://www.proceso.com.mx/opinion/2026/12/29/2026-poder-atencion-e-ilusion-de-control-386298.html" />
+    <id>https://www.proceso.com.mx/opinion/2026/12/29/2026-poder-atencion-e-ilusion-de-control-386298.html</id>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>Proceso</name>
     </author>
@@ -319,63 +369,16 @@
     <title>Las portadas del año</title>
     <link href="https://www.proceso.com.mx/reportajes/2026/12/23/las-portadas-de-proceso-385992.html" />
     <id>https://www.proceso.com.mx/reportajes/2026/12/23/las-portadas-de-proceso-385992.html</id>
-    <updated>2026-12-28T15:21:15Z</updated>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>PVEM “le quita cheque en blanco” a Morena</title>
-    <link href="https://www.eluniversal.com.mx/opinion/kiosko/pvem-le-quita-cheque-en-blanco-a-morena-para-definir-candidaturas/" />
-    <id>https://www.eluniversal.com.mx/opinion/kiosko/pvem-le-quita-cheque-en-blanco-a-morena-para-definir-candidaturas/</id>
-    <updated>2026-12-28T15:21:15Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Irán, una guerra, ¿y el fin de la disuasión?</title>
-    <link href="https://www.eluniversal.com.mx/opinion/solange-marquez/iran-una-guerra-y-el-fin-de-la-disuasion/" />
-    <id>https://www.eluniversal.com.mx/opinion/solange-marquez/iran-una-guerra-y-el-fin-de-la-disuasion/</id>
-    <updated>2026-12-28T15:21:15Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>“Pensamos que el llamado de auxilio era una broma”; pobladores de Chivela recuerdan rescate de pasajeros del Tren Interoceánico</title>
-    <link href="https://www.eluniversal.com.mx/nacion/pensamos-que-el-llamado-de-auxilio-era-una-broma-pobladores-de-chivela-recuerdan-rescate-de-pasajeros-del-tren-interoceanico/" />
-    <id>https://www.eluniversal.com.mx/nacion/pensamos-que-el-llamado-de-auxilio-era-una-broma-pobladores-de-chivela-recuerdan-rescate-de-pasajeros-del-tren-interoceanico/</id>
-    <updated>2026-12-28T15:21:15Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Adal Ramones ya tiene sustituto y vive en su casa</title>
-    <link href="https://www.eluniversal.com.mx/espectaculos/adal-ramones-ya-tiene-sustituto-y-vive-en-su-casa/" />
-    <id>https://www.eluniversal.com.mx/espectaculos/adal-ramones-ya-tiene-sustituto-y-vive-en-su-casa/</id>
-    <updated>2026-12-28T15:21:15Z</updated>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Coatepec Harinas pide ayuda tras disturbios</title>
-    <link href="https://www.eluniversal.com.mx/opinion/el-caballito/coatepec-harinas-pide-ayuda-tras-disturbios/" />
-    <id>https://www.eluniversal.com.mx/opinion/el-caballito/coatepec-harinas-pide-ayuda-tras-disturbios/</id>
-    <updated>2026-12-28T15:21:15Z</updated>
-    <summary>El Caballito</summary>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Nostalgia navideña</title>
-    <link href="https://www.eluniversal.com.mx/carton/kemchs/nostalgia-navidena/" />
-    <id>https://www.eluniversal.com.mx/carton/kemchs/nostalgia-navidena/</id>
-    <updated>2026-12-28T15:21:15Z</updated>
-    <summary>Cartón de KEMCHS</summary>
+    <title>¿Ha llegado la hora de Cuba?</title>
+    <link href="https://www.eluniversal.com.mx/opinion/jorge-lomonaco/ha-llegado-la-hora-de-cuba/" />
+    <id>https://www.eluniversal.com.mx/opinion/jorge-lomonaco/ha-llegado-la-hora-de-cuba/</id>
+    <updated>2026-12-29T14:24:07Z</updated>
     <author>
       <name>El Universal</name>
     </author>
