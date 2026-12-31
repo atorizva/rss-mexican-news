@@ -2,195 +2,156 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Mexican News</title>
   <id>tag:atorizva.github.io,2026:rss-mexican-news</id>
-  <updated>2026-12-30T13:31:30Z</updated>
+  <updated>2026-12-31T13:46:14Z</updated>
   <link href="https://atorizva.github.io/rss-mexican-news/feed.xml" rel="self" />
   <entry>
-    <title>Marco Rubio busca cambio de régimen en Cuba sin invasión de Estados Unidos: Pascoe Pierce</title>
-    <link href="https://www.excelsior.com.mx/internacional/marco-rubio-busca-cambio-regimen-cuba-sin-invasion-estados-unidos-pascoe-pierce" />
-    <id>https://www.excelsior.com.mx/internacional/marco-rubio-busca-cambio-regimen-cuba-sin-invasion-estados-unidos-pascoe-pierce</id>
-    <updated>2026-12-30T10:45:00Z</updated>
-    <summary>El exembajador Ricardo Pascoe Pierce considera que el reciente ataque con misiles en La Habana es una estrategia para forzar un diálogo y dividir a la cúpula cubana. Asimismo, destaca la influencia del secretario Marco Rubio en empujar una transición política pacífica en la isla</summary>
+    <title>Marina detiene en Mazatlán a 'El Circo', operador de Los Chapos</title>
+    <link href="https://www.excelsior.com.mx/nacional/detienen-mazatlan-circo-operador-chapos-sinaloa" />
+    <id>https://www.excelsior.com.mx/nacional/detienen-mazatlan-circo-operador-chapos-sinaloa</id>
+    <updated>2026-12-31T12:13:07Z</updated>
+    <summary>La Marina aseguró armamento y presuntas drogas durante el operativo. El detenido también es investigado por agresiones recientes.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Chocan en ONU por ofensiva contra Cuba; solución queda en el limbo</title>
-    <link href="https://www.excelsior.com.mx/internacional/chocan-onu-ofensiva-vs-cuba-solucion-limbo" />
-    <id>https://www.excelsior.com.mx/internacional/chocan-onu-ofensiva-vs-cuba-solucion-limbo</id>
-    <updated>2026-12-30T09:55:00Z</updated>
-    <summary>Nueve de 15 integrantes del Consejo de Seguridad cuestionaron el bombardeo en La Habana; América Latina lució dividida; Washington alegó legítima defensa</summary>
+    <title>La Revolución Cubana, herida, cumple 68 años entre la presión internacional y la resistencia</title>
+    <link href="https://www.excelsior.com.mx/internacional/revolucion-cubana-herida-cumple-68-anos-entre-presion-internacional-y-resistencia-1" />
+    <id>https://www.excelsior.com.mx/internacional/revolucion-cubana-herida-cumple-68-anos-entre-presion-internacional-y-resistencia-1</id>
+    <updated>2026-12-31T10:45:00Z</updated>
+    <summary>Ocho meses antes del triunfo del Movimiento 26 de Julio, Excélsior estuvo con Fidel Castro y otros jefes guerrilleros en la Sierra Maestra, desde donde avanzaron para llegar el 1 de enero de 1959 a La Habana a instaurar un régimen que hoy, 2026, permanece</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Firma de adenda por rebaja de jornada laboral, antes de 2027; medida beneficiará a 13 millones de personas: STPS</title>
-    <link href="https://www.eluniversal.com.mx/cartera/firma-de-adenda-por-rebaja-de-jornada-laboral-antes-de-2027-medida-beneficiara-a-13-millones-de-personas-stps/" />
-    <id>https://www.eluniversal.com.mx/cartera/firma-de-adenda-por-rebaja-de-jornada-laboral-antes-de-2027-medida-beneficiara-a-13-millones-de-personas-stps/</id>
-    <updated>2026-12-30T09:33:47Z</updated>
-    <summary>La medida beneficiará a 13 millones de personas, según estimaciones de la Secretaría del Trabajo y Previsión Social; patrones deben demostrar el acuerdo con empleados</summary>
+    <title>Avalancha sepulta una aldea en Cachemira; hay 28 muertos y 60 desaparecidos</title>
+    <link href="https://www.excelsior.com.mx/internacional/avalancha-sepulta-aldea-cachemira-temen-60-muertos" />
+    <id>https://www.excelsior.com.mx/internacional/avalancha-sepulta-aldea-cachemira-temen-60-muertos</id>
+    <updated>2026-12-31T09:53:46Z</updated>
+    <summary>Cachemira enfrenta su peor tormenta invernal en más de 50 años, con lluvias y nevadas que han dejado decenas de miles de personas aisladas.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Trump firma ley que prohíbe vender autos chinos en EU hasta 2042</title>
+    <link href="https://www.excelsior.com.mx/internacional/trump-firma-ley-prohibe-vender-autos-chinos-eu-hasta-2042" />
+    <id>https://www.excelsior.com.mx/internacional/trump-firma-ley-prohibe-vender-autos-chinos-eu-hasta-2042</id>
+    <updated>2026-12-31T09:31:51Z</updated>
+    <summary>La legislación también alcanza las tecnologías automotrices vinculadas a China y recibió un amplio respaldo bipartidista en el Congreso.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Cancillería, sin versiones estenográficas de las llamadas entre Sheinbaum y Trump; SRE reporta sólo 14 de 22 comunicaciones</title>
+    <link href="https://www.eluniversal.com.mx/nacion/cancilleria-sin-versiones-estenograficas-de-las-llamadas-entre-sheinbaum-y-trump-sre-reporta-solo-14-de-22-comunicaciones/" />
+    <id>https://www.eluniversal.com.mx/nacion/cancilleria-sin-versiones-estenograficas-de-las-llamadas-entre-sheinbaum-y-trump-sre-reporta-solo-14-de-22-comunicaciones/</id>
+    <updated>2026-12-31T09:30:56Z</updated>
+    <summary>La respuesta oficial a la solicitud de información de EL UNIVERSAL deja en evidencia una diferencia entre el número de comunicaciones reportadas públicamente y los registros documentales entregados</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Condenan en la ONU ataque de Estados Unidos a Cuba; ven violación del derecho internacional</title>
-    <link href="https://www.eluniversal.com.mx/mundo/condenan-en-la-onu-ataque-de-estados-unidos-a-cuba-ven-violacion-del-derecho-internacional/" />
-    <id>https://www.eluniversal.com.mx/mundo/condenan-en-la-onu-ataque-de-estados-unidos-a-cuba-ven-violacion-del-derecho-internacional/</id>
-    <updated>2026-12-30T09:12:56Z</updated>
+    <title>Matrícula de preescolar en México cae 19% en seis años; alertan por deuda con la infancia</title>
+    <link href="https://www.eluniversal.com.mx/nacion/matricula-de-preescolar-en-mexico-cae-19-en-seis-anos-alertan-por-deuda-con-la-infancia/" />
+    <id>https://www.eluniversal.com.mx/nacion/matricula-de-preescolar-en-mexico-cae-19-en-seis-anos-alertan-por-deuda-con-la-infancia/</id>
+    <updated>2026-12-31T09:29:08Z</updated>
+    <summary>En seis ciclos escolares, la atención a los menores de cuatro años cayó de 89.5% a 71.2%, mientras el nivel preescolar perdió más de 910 mil alumnos, indican cifras de la Secretaría de Educación Pública; especialistas advierten que el retroceso profundiza las desigualdades educativas desde la primera infancia</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Emi Blue y Make Guaracha Great Again: el nuevo rumbo de la música latina</title>
-    <link href="https://www.excelsior.com.mx/espectaculos/emi-blue-y-make-guaracha-great-again-nuevo-rumbo-musica-latina" />
-    <id>https://www.excelsior.com.mx/espectaculos/emi-blue-y-make-guaracha-great-again-nuevo-rumbo-musica-latina</id>
-    <updated>2026-12-30T08:58:00Z</updated>
-    <summary>Excélsior aprovechó el fin de año para platicar con uno de los valores más importantes y prometedores de la escena urbana, del perreo y la guaracha</summary>
+    <title>García Márquez, Beethoven y Frida Kahlo: los grandes aniversarios culturales de 2027</title>
+    <link href="https://www.excelsior.com.mx/cultura/garcia-marquez-beethoven-y-frida-kahlo-grandes-aniversarios-culturales-2027" />
+    <id>https://www.excelsior.com.mx/cultura/garcia-marquez-beethoven-y-frida-kahlo-grandes-aniversarios-culturales-2027</id>
+    <updated>2026-12-31T09:05:00Z</updated>
+    <summary>En el año también se conmemorarán los 100 años del nacimiento de Tomás Segovia, Rodolfo Walsh, Adolfo Mexiac y Mstislav Rostropóvich, entre otros</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>EZLN y madres buscadoras peregrinan a la Basílica de Guadalupe por desaparecidos</title>
-    <link href="https://www.excelsior.com.mx/nacional/ezln-madres-buscadoras-peregrinan-basilica-desaparecidos" />
-    <id>https://www.excelsior.com.mx/nacional/ezln-madres-buscadoras-peregrinan-basilica-desaparecidos</id>
-    <updated>2026-12-30T08:31:53Z</updated>
-    <summary>La peregrinación reunió a madres buscadoras y mil 550 integrantes del EZLN, como parte de la Gira por la Vida en la Ciudad de México.</summary>
+    <title>Coral Bracho y Ricardo Gallardo ganan el Premio Nacional de Artes y Literatura 2026</title>
+    <link href="https://www.excelsior.com.mx/cultura/coral-bracho-y-ricardo-gallardo-ganan-premio-nacional-artes-y-literatura-2026" />
+    <id>https://www.excelsior.com.mx/cultura/coral-bracho-y-ricardo-gallardo-ganan-premio-nacional-artes-y-literatura-2026</id>
+    <updated>2026-12-31T09:05:00Z</updated>
+    <summary>Sarah Corona Berkin y el Colectivo de Hongueras Pjiekakjoo también fueron reconocidos en las categorías de Historia, Ciencias Sociales y Filosofía, y Artes y Tradiciones Populares, respectivamente.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Mexicano herido en la guerra de Rusia pide ayuda para volver a México</title>
-    <link href="https://www.excelsior.com.mx/nacional/mexicano-herido-guerra-rusia-pide-volver-mexico" />
-    <id>https://www.excelsior.com.mx/nacional/mexicano-herido-guerra-rusia-pide-volver-mexico</id>
-    <updated>2026-12-30T08:30:00Z</updated>
-    <summary>Un mexicano herido en la guerra entre Rusia y Ucrania pide su repatriación. Guadalupe Torres perdió el pasaporte, aún no camina y sigue hospitalizado en Rusia.</summary>
+    <title>'Angry Birds 3' regresa a los cines con voces icónicas del doblaje y El Papá de México</title>
+    <link href="https://www.excelsior.com.mx/espectaculos/angry-birds-3-regresa-cines-con-voces-iconicas-doblaje-y-papa-mexico" />
+    <id>https://www.excelsior.com.mx/espectaculos/angry-birds-3-regresa-cines-con-voces-iconicas-doblaje-y-papa-mexico</id>
+    <updated>2026-12-31T09:00:00Z</updated>
+    <summary>En 'Angry Birds 3: La película', Red y Silver enfrentan su mayor reto hasta ahora: la paternidad. Platicamos con las voces en español —Faisy (Chuck), Cristina Hernández (Silver) y Claus Maluf, "El Papá de México"— sobre la magia de trascender con la voz y lo difícil que es aprender a soltar a los hijos</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>El último vestigio de la muralla de Veracruz contará su historia</title>
-    <link href="https://www.excelsior.com.mx/cultura/ultimo-vestigio-muralla-veracruz-contara-historia" />
-    <id>https://www.excelsior.com.mx/cultura/ultimo-vestigio-muralla-veracruz-contara-historia</id>
-    <updated>2026-12-30T08:12:00Z</updated>
-    <summary>El Baluarte de Santiago renovará su propuesta museográfica para exhibir restos de la antigua fortificación y hallazgos arqueológicos; las Joyas del Pescador serán trasladadas a San Juan de Ulúa.</summary>
+    <title>Mercado negro de vapeadores consume a niños; en México está prohibida su venta</title>
+    <link href="https://www.excelsior.com.mx/nacional/nacional-vapeadores-mexico-prohibicion-mercado-negro-narco" />
+    <id>https://www.excelsior.com.mx/nacional/nacional-vapeadores-mexico-prohibicion-mercado-negro-narco</id>
+    <updated>2026-12-31T09:00:00Z</updated>
+    <summary>La prohibición de los vapeadores en México llevó su venta al narco y a las escuelas. Qué pasa en Sonora y Baja California, y qué hay tras lo que dice la DEA.</summary>
     <author>
       <name>Excélsior</name>
     </author>
   </entry>
   <entry>
-    <title>Precios de alimentos en México: jitomate cede, pero aún cuesta el doble</title>
-    <link href="https://www.excelsior.com.mx/nacional/precios-alimentos-mexico-jitomate-cede-aun-cuesta-doble" />
-    <id>https://www.excelsior.com.mx/nacional/precios-alimentos-mexico-jitomate-cede-aun-cuesta-doble</id>
-    <updated>2026-12-30T08:10:42Z</updated>
-    <summary>La cosecha de Sinaloa ayuda a bajar el costo, pero papa, limón y cebolla se encarecen, reporta el director de mercados agrícolas</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>El Eco, el Espacio Escultórico y Cadereyta: tres joyas bajo protección patrimonial</title>
-    <link href="https://www.excelsior.com.mx/cultura/eco-espacio-escultorico-y-cadereyta-tres-joyas-bajo-proteccion-patrimonial" />
-    <id>https://www.excelsior.com.mx/cultura/eco-espacio-escultorico-y-cadereyta-tres-joyas-bajo-proteccion-patrimonial</id>
-    <updated>2026-12-30T08:01:00Z</updated>
-    <summary>Los tres sitios recibieron declaratorias federales que reconocen su valor artístico, arquitectónico, histórico y cultural.</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Inteligencia israelí alertó sobre presuntos drones iraníes en Cuba; Trump sabía</title>
-    <link href="https://www.excelsior.com.mx/internacional/inteligencia-israeli-alerto-sobre-drones-iranies-cuba-trump-sabia" />
-    <id>https://www.excelsior.com.mx/internacional/inteligencia-israeli-alerto-sobre-drones-iranies-cuba-trump-sabia</id>
-    <updated>2026-12-30T07:25:19Z</updated>
-    <summary>Informes entregados en 2025 al mandatario estadunidense señalaban que Teherán habría provisto tecnología</summary>
-    <author>
-      <name>Excélsior</name>
-    </author>
-  </entry>
-  <entry>
-    <title>"Nunca vamos a disculparnos por proteger a nuestra gente"; Marco Rubio dice que EU mantiene en secreto conversaciones con Cuba</title>
-    <link href="https://www.eluniversal.com.mx/mundo/nunca-vamos-a-disculparnos-por-proteger-a-nuestra-gente-marco-rubio-dice-que-eu-mantiene-en-secreto-conversaciones-con-cuba/" />
-    <id>https://www.eluniversal.com.mx/mundo/nunca-vamos-a-disculparnos-por-proteger-a-nuestra-gente-marco-rubio-dice-que-eu-mantiene-en-secreto-conversaciones-con-cuba/</id>
-    <updated>2026-12-30T02:52:35Z</updated>
-    <summary>Marco Rubio asegura que los contactos buscan avanzar en una iniciativa diplomática, mientras Trump defiende un cambio político en la isla</summary>
+    <title>SAT pone lupa a sindicatos, municipios y donatarias; reforzará vigilancia fiscal en 2027</title>
+    <link href="https://www.eluniversal.com.mx/cartera/sat-pone-lupa-a-sindicatos-municipios-y-donatarias-reforzara-vigilancia-fiscal-en-2027/" />
+    <id>https://www.eluniversal.com.mx/cartera/sat-pone-lupa-a-sindicatos-municipios-y-donatarias-reforzara-vigilancia-fiscal-en-2027/</id>
+    <updated>2026-12-31T08:55:25Z</updated>
+    <summary>En 2027, año de elecciones intermedias, el fisco también vigilará a personas morales como partidos políticos, gobiernos estatales, municipios y asociaciones religiosas</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Lula dice que llamó a Díaz-Canel para expresar su "solidaridad" tras ataque de EU a Cuba; critica omisión del Consejo de Seguridad</title>
-    <link href="https://www.eluniversal.com.mx/mundo/lula-expresa-solidaridad-con-cuba-tras-ataque-de-eu-critica-omision-del-consejo-de-seguridad/" />
-    <id>https://www.eluniversal.com.mx/mundo/lula-expresa-solidaridad-con-cuba-tras-ataque-de-eu-critica-omision-del-consejo-de-seguridad/</id>
-    <updated>2026-12-30T02:10:53Z</updated>
-    <summary>Por medio de X, el presidente brasileño calificó de inaceptables las acciones militares de Washington</summary>
+    <title>Largas filas y horas de espera por la licencia permanente; cientos abarrotan macromódulo de la Magdalena Mixiuhca</title>
+    <link href="https://www.eluniversal.com.mx/metropoli/largas-filas-y-horas-de-espera-por-la-licencia-permanente-cientos-abarrotan-macromodulo-de-la-magdalena-mixiuhca/" />
+    <id>https://www.eluniversal.com.mx/metropoli/largas-filas-y-horas-de-espera-por-la-licencia-permanente-cientos-abarrotan-macromodulo-de-la-magdalena-mixiuhca/</id>
+    <updated>2026-12-31T08:02:52Z</updated>
+    <summary>A horas de que venza el plazo de pago, solicitantes de CDMX, Edomex y otros estados esperan hasta 17 horas para asegurar el documento permanente</summary>
     <author>
       <name>El Universal</name>
     </author>
   </entry>
   <entry>
-    <title>Trump defiende ataque a Cuba; califica a la isla de "gran amenaza" para los países del hemisferio</title>
-    <link href="https://www.eluniversal.com.mx/mundo/trump-defiende-ataque-a-cuba-califica-a-la-isla-de-gran-amenaza-para-los-paises-del-hemisferio/" />
-    <id>https://www.eluniversal.com.mx/mundo/trump-defiende-ataque-a-cuba-califica-a-la-isla-de-gran-amenaza-para-los-paises-del-hemisferio/</id>
-    <updated>2026-12-30T00:45:18Z</updated>
-    <summary>En la reunión del Escudo de las Américas, Trump defendió el reciente ataque militar estadounidense contra Cuba</summary>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>"Si no tienes noticias mías al mediodía fue que me arrestaron"; periodista Yoani Sánchez relata el día después del ataque de EU a Cuba</title>
-    <link href="https://www.eluniversal.com.mx/mundo/si-no-tienes-noticias-mias-al-mediodia-fue-que-me-arrestaron-periodista-yoani-sanchez-relata-el-dia-despues-del-ataque-de-eu-a-cuba/" />
-    <id>https://www.eluniversal.com.mx/mundo/si-no-tienes-noticias-mias-al-mediodia-fue-que-me-arrestaron-periodista-yoani-sanchez-relata-el-dia-despues-del-ataque-de-eu-a-cuba/</id>
-    <updated>2026-12-30T00:27:04Z</updated>
-    <summary>En una crónica compartida en su medio 14ymedio, la periodista cubana describió el ambiente que se siente entre los habitantes</summary>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo; "Putin disfruta destruyendo", expresa Zelensky</title>
-    <link href="https://www.eluniversal.com.mx/mundo/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-ano-nuevo-putin-disfruta-destruyendo-expresa-zelensky/" />
-    <id>https://www.eluniversal.com.mx/mundo/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-ano-nuevo-putin-disfruta-destruyendo-expresa-zelensky/</id>
-    <updated>2026-12-30T00:07:39Z</updated>
-    <summary>De acuerdo con periodistas de la AFP, se escucharon al menos 4 explosiones después de la media noche luego de que la fuerza aérea avisara de la llegada de los misiles</summary>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Ataque de EU a Cuba desata críticas a Trump; así retratan cartones de la prensa nacional la ofensiva estadounidense</title>
-    <link href="https://www.eluniversal.com.mx/mundo/ataque-de-eu-a-cuba-desata-criticas-a-trump-asi-retratan-cartones-de-la-prensa-nacional-la-ofensiva-estadounidense/" />
-    <id>https://www.eluniversal.com.mx/mundo/ataque-de-eu-a-cuba-desata-criticas-a-trump-asi-retratan-cartones-de-la-prensa-nacional-la-ofensiva-estadounidense/</id>
-    <updated>2026-12-29T22:36:39Z</updated>
-    <summary>Tras los ataques a Cuba, medios de comunicación criticaron los hechos por medio de caricaturas</summary>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>¿Raúl Castro pidió que lo maten antes que ser capturado por EU?; según The Telegraph ya dio instrucciones en caso de invasión</title>
-    <link href="https://www.eluniversal.com.mx/mundo/raul-castro-pidio-que-lo-maten-antes-que-ser-capturado-por-eu-segun-the-telegraph-ya-dio-instrucciones-en-caso-de-invasion/" />
-    <id>https://www.eluniversal.com.mx/mundo/raul-castro-pidio-que-lo-maten-antes-que-ser-capturado-por-eu-segun-the-telegraph-ya-dio-instrucciones-en-caso-de-invasion/</id>
-    <updated>2026-12-29T19:40:06Z</updated>
-    <summary>La supuesta medida habría surgido raíz de la captura de Nicolás Maduro, expresidente de Venezuela, quien está preso en Nueva York y enfrenta cargos penales</summary>
-    <author>
-      <name>El Universal</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Cámara de Diputados recibe casi 70% de las reformas del Ejecutivo</title>
-    <link href="https://www.excelsior.com.mx/nacional/nacional-diputados-reformas-ejecutivo-iniciativas-lxvi-legislatura" />
-    <id>https://www.excelsior.com.mx/nacional/nacional-diputados-reformas-ejecutivo-iniciativas-lxvi-legislatura</id>
-    <updated>2026-12-29T08:30:00Z</updated>
-    <summary>Palacio Nacional prefirió San Lázaro: 78 de 114 iniciativas del Ejecutivo nacieron en la Cámara de Diputados. Conoce qué reformas siguen detenidas en el Senado</summary>
+    <title>Senado aumenta 73% su productividad legislativa respecto a 2024</title>
+    <link href="https://www.excelsior.com.mx/nacional/senado-aumenta-73-productividad-legislativa-respecto-2024" />
+    <id>https://www.excelsior.com.mx/nacional/senado-aumenta-73-productividad-legislativa-respecto-2024</id>
+    <updated>2026-12-31T07:57:16Z</updated>
+    <summary>El Senado atendió 71 asuntos legislativos en el periodo ordinario de sesiones que recién concluyó; laboró un total de 121 horas y 30 minutos durante 33 jornadas</summary>
     <author>
       <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Embajada de EU en Cuba emite alerta de seguridad y pide a sus ciudadanos considerar salir de la isla</title>
+    <link href="https://www.excelsior.com.mx/internacional/alerta-seguridad-estadunidenses-cuba" />
+    <id>https://www.excelsior.com.mx/internacional/alerta-seguridad-estadunidenses-cuba</id>
+    <updated>2026-12-31T03:27:13Z</updated>
+    <summary>La Embajada de Estados Unidos emitió una alerta en Cuba y pidió a sus ciudadanos considerar salir de la isla; el aeropuerto José Martí sigue operativo.</summary>
+    <author>
+      <name>Excélsior</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Trump notifica al Congreso de EU de ataques contra Cuba; los califica de "limitados" y "mesurados"</title>
+    <link href="https://www.eluniversal.com.mx/mundo/trump-notifica-al-congreso-de-eu-de-ataques-contra-cuba-los-califica-de-limitados-y-mesurados/" />
+    <id>https://www.eluniversal.com.mx/mundo/trump-notifica-al-congreso-de-eu-de-ataques-contra-cuba-los-califica-de-limitados-y-mesurados/</id>
+    <updated>2026-12-31T02:28:08Z</updated>
+    <summary>En una carta enviada el martes y dirigida al senador Chuck Grassley, aseguró que Marco Rubio ha sido “enviado para entregar nuestros términos” al gobierno cubano</summary>
+    <author>
+      <name>El Universal</name>
     </author>
   </entry>
   <entry>
@@ -284,65 +245,65 @@
     </author>
   </entry>
   <entry>
-    <title>EN VIVO: Conferencia mañanera de Sheinbaum (301226)</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/30/en-vivo-conferencia-mananera-de-sheinbaum-301226-386377.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/30/en-vivo-conferencia-mananera-de-sheinbaum-301226-386377.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <title>SRE atiende 124 llamadas de mexicanos en Cuba; parte vuelo especial de Aeroméxico desde La Habana</title>
+    <link href="https://www.proceso.com.mx/nacional/2026/12/30/sre-atiende-124-llamadas-de-mexicanos-en-cuba-parte-vuelo-especial-de-aeromexico-desde-la-habana-386440.html" />
+    <id>https://www.proceso.com.mx/nacional/2026/12/30/sre-atiende-124-llamadas-de-mexicanos-en-cuba-parte-vuelo-especial-de-aeromexico-desde-la-habana-386440.html</id>
+    <updated>2026-12-31T13:46:14Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Hambre y persecución política: cubanos exhiben ante jueces mexicanos la crisis humanitaria de la isla</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/30/hambre-y-persecucion-politica-cubanos-exhiben-ante-jueces-mexicanos-386360.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/30/hambre-y-persecucion-politica-cubanos-exhiben-ante-jueces-mexicanos-386360.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <title>Trump impone un arancel del 15% al cobre refinado desde 2027, y subirá al 30% en 2028</title>
+    <link href="https://www.proceso.com.mx/economia/2026/12/30/trump-impone-un-arancel-del-15-al-cobre-refinado-desde-2027-386441.html" />
+    <id>https://www.proceso.com.mx/economia/2026/12/30/trump-impone-un-arancel-del-15-al-cobre-refinado-desde-2027-386441.html</id>
+    <updated>2026-12-31T13:46:14Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Deuda pública apunta en 2027 a su mayor proporción del PIB en más de 20 años</title>
-    <link href="https://www.proceso.com.mx/economia/2026/12/30/deuda-publica-apunta-en-2027-a-su-mayor-proporcion-del-pib-386206.html" />
-    <id>https://www.proceso.com.mx/economia/2026/12/30/deuda-publica-apunta-en-2027-a-su-mayor-proporcion-del-pib-386206.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
-    <summary>En 2006, con Fox, la deuda representaba el 28.2% del PIB; al llegar AMLO ascendió a 43.6% y con Sheinbaum se disparará a 55 por ciento, de acuerdo con Hacienda.</summary>
+    <title>El futuro de Cuba tras el ataque de Trump: entre la negociación y la sucesión autoritaria</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/31/el-futuro-de-cuba-tras-el-ataque-de-trump-386434.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/31/el-futuro-de-cuba-tras-el-ataque-de-trump-386434.html</id>
+    <updated>2026-12-31T13:46:14Z</updated>
+    <summary>En entrevista con Proceso, el historiador Rafael Rojas analiza los posibles intereses de Washington en la isla y advierte que ni una negociación bilateral ni una escalada de la confrontación garantizarían una transición democrática; además, señala que el gobierno de Claudia Sheinbaum no ha ofrecido alternativas al suministro de combustible para Cuba.</summary>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>"Traición a la patria": el WhatsApp con que Cuba recluta menores tras el bombardeo de Trump en La Habana</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/30/traicion-a-la-patria-el-whatsapp-con-que-cuba-recluta-menores-tras-386368.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/30/traicion-a-la-patria-el-whatsapp-con-que-cuba-recluta-menores-tras-386368.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <title>Apuestas sospechosas en Polymarket previas al ataque de EU a Cuba; una cuenta ganó al menos 45 mil dólares</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/30/apuestas-sospechosas-en-polymarket-previas-al-ataque-de-eu-a-cuba-una-cuenta-gano-al-menos-45-mil-dolares-386438.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/30/apuestas-sospechosas-en-polymarket-previas-al-ataque-de-eu-a-cuba-una-cuenta-gano-al-menos-45-mil-dolares-386438.html</id>
+    <updated>2026-12-31T13:46:14Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Marco Rubio tiene un “mal diagnóstico” sobre Cuba: López-Levy</title>
-    <link href="https://www.proceso.com.mx/internacional/2026/12/30/marco-rubio-tiene-un-mal-diagnostico-sobre-cuba-lopez-levy-386371.html" />
-    <id>https://www.proceso.com.mx/internacional/2026/12/30/marco-rubio-tiene-un-mal-diagnostico-sobre-cuba-lopez-levy-386371.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <title>Un terremoto de magnitud 6 sacude el sur de la isla de Java</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/30/un-terremoto-de-magnitud-6-sacude-el-sur-de-la-isla-de-java-386439.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/30/un-terremoto-de-magnitud-6-sacude-el-sur-de-la-isla-de-java-386439.html</id>
+    <updated>2026-12-31T13:46:14Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Multas por cargar gasolina con motor encendido: montos y donde aplican</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/30/multas-por-cargar-gasolina-con-motor-encendido-montos-y-donde-aplican-386332.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/30/multas-por-cargar-gasolina-con-motor-encendido-montos-y-donde-aplican-386332.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <title>Choque de autobús en el este de Turquía deja 23 muertos y 26 heridos, según medios estatales</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/31/choque-de-autobus-en-el-este-de-turquia-deja-23-muertos-y-26-heridos-segun-medios-estatales-386442.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/31/choque-de-autobus-en-el-este-de-turquia-deja-23-muertos-y-26-heridos-segun-medios-estatales-386442.html</id>
+    <updated>2026-12-31T13:46:14Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>¿Te robaron el celular? Así puedes bloquear tu banca móvil y proteger tu dinero</title>
-    <link href="https://www.proceso.com.mx/nacional/2026/12/30/te-robaron-el-celular-asi-puedes-bloquear-tu-banca-movil-y-proteger-tu-dinero-386333.html" />
-    <id>https://www.proceso.com.mx/nacional/2026/12/30/te-robaron-el-celular-asi-puedes-bloquear-tu-banca-movil-y-proteger-tu-dinero-386333.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <title>Sandro Castro: el nieto de Fidel que critica a Díaz-Canel y defiende el capitalismo</title>
+    <link href="https://www.proceso.com.mx/internacional/2026/12/31/sandro-castro-el-nieto-de-fidel-que-critica-a-diaz-canel-y-defiende-el-capitalismo-386402.html" />
+    <id>https://www.proceso.com.mx/internacional/2026/12/31/sandro-castro-el-nieto-de-fidel-que-critica-a-diaz-canel-y-defiende-el-capitalismo-386402.html</id>
+    <updated>2026-12-31T13:46:14Z</updated>
     <author>
       <name>Proceso</name>
     </author>
@@ -351,16 +312,16 @@
     <title>Cuba, una amenaza militar, según Trump</title>
     <link href="https://www.proceso.com.mx/opinion/2026/12/29/cuba-una-amenaza-militar-segun-trump-386318.html" />
     <id>https://www.proceso.com.mx/opinion/2026/12/29/cuba-una-amenaza-militar-segun-trump-386318.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <updated>2026-12-31T13:46:14Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>2026: poder, atención e ilusión de control</title>
-    <link href="https://www.proceso.com.mx/opinion/2026/12/29/2026-poder-atencion-e-ilusion-de-control-386298.html" />
-    <id>https://www.proceso.com.mx/opinion/2026/12/29/2026-poder-atencion-e-ilusion-de-control-386298.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <title>Tren Interoceánico: una tragedia precedida por advertencias</title>
+    <link href="https://www.proceso.com.mx/opinion/2026/12/31/tren-interoceanico-una-tragedia-precedida-por-advertencias-386432.html" />
+    <id>https://www.proceso.com.mx/opinion/2026/12/31/tren-interoceanico-una-tragedia-precedida-por-advertencias-386432.html</id>
+    <updated>2026-12-31T13:46:14Z</updated>
     <author>
       <name>Proceso</name>
     </author>
@@ -369,16 +330,53 @@
     <title>Las portadas del año</title>
     <link href="https://www.proceso.com.mx/reportajes/2026/12/23/las-portadas-de-proceso-385992.html" />
     <id>https://www.proceso.com.mx/reportajes/2026/12/23/las-portadas-de-proceso-385992.html</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <updated>2026-12-31T13:46:14Z</updated>
     <author>
       <name>Proceso</name>
     </author>
   </entry>
   <entry>
-    <title>Los gallos de MC a las alcaldías y diputaciones</title>
-    <link href="https://www.eluniversal.com.mx/opinion/el-caballito/los-gallos-de-mc-a-las-alcaldias-y-diputaciones/" />
-    <id>https://www.eluniversal.com.mx/opinion/el-caballito/los-gallos-de-mc-a-las-alcaldias-y-diputaciones/</id>
-    <updated>2026-12-30T13:31:30Z</updated>
+    <title>Presume alcaldesa familia y tenis de lujo de sus hijos arruinan la foto</title>
+    <link href="https://www.eluniversal.com.mx/opinion/kiosko/presume-alcaldesa-familia-y-tenis-de-lujo-de-sus-hijos-arruinan-la-foto/" />
+    <id>https://www.eluniversal.com.mx/opinion/kiosko/presume-alcaldesa-familia-y-tenis-de-lujo-de-sus-hijos-arruinan-la-foto/</id>
+    <updated>2026-12-31T13:46:14Z</updated>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Sin pirotecnia y sin alcohol recibirá la CDMX el 2027</title>
+    <link href="https://www.eluniversal.com.mx/opinion/el-caballito/sin-pirotecnia-y-sin-alcohol-recibira-la-cdmx-el-2027/" />
+    <id>https://www.eluniversal.com.mx/opinion/el-caballito/sin-pirotecnia-y-sin-alcohol-recibira-la-cdmx-el-2027/</id>
+    <updated>2026-12-31T13:46:14Z</updated>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>“Krasznahorkai explora la realidad espiritual y política”: Adan Kovacsics, traductor y escritor</title>
+    <link href="https://www.eluniversal.com.mx/cultura/krasznahorkai-explora-la-realidad-espiritual-y-politica-adan-kovacsics-traductor-y-escritor/" />
+    <id>https://www.eluniversal.com.mx/cultura/krasznahorkai-explora-la-realidad-espiritual-y-politica-adan-kovacsics-traductor-y-escritor/</id>
+    <updated>2026-12-31T13:46:14Z</updated>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Dilema de fin de año</title>
+    <link href="https://www.eluniversal.com.mx/carton/kemchs/dilema-de-fin-de-ano/" />
+    <id>https://www.eluniversal.com.mx/carton/kemchs/dilema-de-fin-de-ano/</id>
+    <updated>2026-12-31T13:46:14Z</updated>
+    <author>
+      <name>El Universal</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Forjados del mismo hierro</title>
+    <link href="https://www.eluniversal.com.mx/carton/galindo/forjados-del-mismo-hierro/" />
+    <id>https://www.eluniversal.com.mx/carton/galindo/forjados-del-mismo-hierro/</id>
+    <updated>2026-12-31T13:46:14Z</updated>
+    <summary>Cartón de GALINDO</summary>
     <author>
       <name>El Universal</name>
     </author>
